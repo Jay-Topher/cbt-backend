@@ -1,11 +1,12 @@
 // path: src/controllers/progress.controller.ts
 import type { Request, Response } from "express";
 import { prisma } from "../db.js";
+import { getSandboxMode } from "../utils/settings.js";
 
 export async function getProgress(req: Request, res: Response) {
   const studentId = req.user!.sub;
   const session = await prisma.examSession.findFirst({
-    where: { studentId },
+    where: { studentId, isSandbox: await getSandboxMode() },
     orderBy: { createdAt: "desc" },
     include: {
       subjectAttempts: {

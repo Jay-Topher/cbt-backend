@@ -3,6 +3,7 @@ import type { Request, Response } from "express";
 import { prisma } from "../db.js";
 import argon2 from "argon2";
 import { Prisma } from "@prisma/client";
+import { getSandboxMode, setSandboxMode } from "../utils/settings.js";
 
 export async function createAdmin(req: Request, res: Response) {
   const { email, password } = req.body;
@@ -39,6 +40,7 @@ export async function listStudents(req: Request, res: Response) {
     orderBy: [{ [sortBy]: order === "asc" ? "asc" : "desc" }],
     include: {
       sessions: {
+        where: { isSandbox: false },
         include: {
           subjectAttempts: { include: { answers: true, subject: true } },
         },
@@ -88,6 +90,7 @@ export async function leaderboard(_req: Request, res: Response) {
   const students = await prisma.student.findMany({
     include: {
       sessions: {
+        where: { isSandbox: false },
         orderBy: { createdAt: "desc" },
         take: 1,
         include: { subjectAttempts: true },
@@ -110,4 +113,16 @@ export async function resetSession(req: Request, res: Response) {
   const { studentId } = req.params;
   await prisma.examSession.deleteMany({ where: { studentId } });
   res.json({ ok: true });
+}
+
+export async function getSandboxModeSetting(_req: Request, res: Response) {
+  res.json({ sandboxMode: await getSandboxMode() });
+}
+
+export async function updateSandboxMode(req: Request, res: Response) {
+  const { enabled } = req.body ?? {};
+  if (typeof enabled !== "boolean") {
+    return res.status(400).json({ error: "`enabled` must be a boolean" });
+  }
+  res.json({ sandboxMode: await setSandboxMode(enabled) });
 }

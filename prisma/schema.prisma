@@ -69,11 +69,14 @@ model ExamSession {
   id              String           @id @default(cuid())
   studentId       String
   status          String           @default("IN_PROGRESS") // IN_PROGRESS | COMPLETED
+  isSandbox       Boolean          @default(false) // true when created while platform sandbox mode is on
   createdAt       DateTime         @default(now())
   updatedAt       DateTime         @updatedAt
   subjectAttempts SubjectAttempt[]
 
   student Student @relation(fields: [studentId], references: [id], onDelete: Cascade)
+
+  @@index([studentId, isSandbox])
 }
 
 model SubjectAttempt {
@@ -108,4 +111,10 @@ model Answer {
 
   @@unique([attemptId, questionId])
   @@index([questionId])
+}
+
+model AppSettings {
+  id          String   @id @default("singleton")
+  sandboxMode Boolean  @default(false)
+  updatedAt   DateTime @updatedAt
 }

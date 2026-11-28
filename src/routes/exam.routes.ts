@@ -3,11 +3,12 @@ import { Router } from "express";
 import { requireAuth } from "../middleware/auth.js";
 import {
   startSession, getAssignedSubjects, startSubject, submitAnswer, finishSubject,
-  getSubjectState, getSessionSummary
+  getSubjectState, getSessionSummary, getMode
 } from "../controllers/exam.controller.js";
 
 const r = Router();
 r.use(requireAuth(["STUDENT"]));
+r.get("/mode", getMode);
 r.post("/start", startSession);
 r.get("/assigned-subjects", getAssignedSubjects);
 r.post("/subject/:subjectId/start", startSubject);
