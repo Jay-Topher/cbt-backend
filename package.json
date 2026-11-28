@@ -12,7 +12,10 @@
     "prisma:migrate": "prisma migrate dev",
     "prisma:deploy": "prisma migrate deploy",
     "db:seed": "tsx prisma/seed.ts",
-    "seed:questions": "tsx prisma/seed-questions.ts"
+    "seed:questions": "tsx prisma/seed-questions.ts",
+    "seed:sandbox": "tsx prisma/seed-sandbox.ts",
+    "db:clear-questions": "tsx prisma/clear-questions.ts",
+    "db:reseed-questions": "npm run db:clear-questions -- --yes && npm run seed:questions"
   },
   "dependencies": {
     "@prisma/client": "^5.20.0",
