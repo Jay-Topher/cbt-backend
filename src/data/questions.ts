@@ -5,2455 +5,1411 @@ export type MCQ = {
   answerIndex: 0 | 1 | 2 | 3;
 };
 
-export const biologyQuestions: MCQ[] = [
-  {
-    prompt:
-      "What is the highest level of classification in the biological hierarchy?",
-    options: ["Kingdom", "Phylum", "Domain", "Species"],
-    answerIndex: 2,
-  },
-  {
-    prompt:
-      "Which taxonomic rank is used to group organisms that can interbreed and produce fertile offspring?",
-    options: ["Genus", "Family", "Order", "Species"],
-    answerIndex: 3,
-  },
-  {
-    prompt: "What is the scientific name for humans?",
-    options: [
-      "Homo sapiens",
-      "Homo erectus",
-      "Homo neanderthalensis",
-      "Australopithecus afarensis",
-    ],
-    answerIndex: 0,
-  },
-  {
-    prompt:
-      "Which kingdom includes organisms that are prokaryotic and unicellular?",
-    options: ["Animalia", "Plantae", "Fungi", "Monera"],
-    answerIndex: 3,
-  },
-  {
-    prompt: "What is the basis of the five-kingdom classification system?",
-    options: [
-      "Morphology",
-      "Cell structure",
-      "Mode of nutrition",
-      "All of the above",
-    ],
-    answerIndex: 3,
-  },
-  {
-    prompt:
-      "The number of times an organism occurs within a given area of a habitat is referred to as",
-    options: [
-      "Population growth rate",
-      "Population frequency",
-      "Population growth rate",
-      "Population density",
-    ],
-    answerIndex: 3,
-  },
-  {
-    prompt:
-      "Which of the following structures controls the activities of the living cell?",
-    options: ["Nucleus", "Centrosome", "Mitochondrion", "Golgi body"],
-    answerIndex: 0,
-  },
-  {
-    prompt: "Snails belong to the phylum?",
-    options: ["Annelida", "Mollusca", "Echinodermata", "Nematode"],
-    answerIndex: 1,
-  },
-  {
-    prompt: "Flatworms and roundworms are said to be invertebrates because?",
-    options: [
-      "they are small animals",
-      "they can live inside the vertebrates",
-      "some of them are unicellular",
-      "they have no backbones",
-    ],
-    answerIndex: 3,
-  },
-  {
-    prompt: "What is the control center of a cell?",
-    options: ["Nucleus", "Mitochondria", "Ribosome", "Lysosome"],
-    answerIndex: 0,
-  },
-  {
-    prompt: "Which organelle is responsible for protein synthesis?",
-    options: [
-      "Ribosome",
-      "Endoplasmic reticulum",
-      "Golgi apparatus",
-      "Lysosome",
-    ],
-    answerIndex: 0,
-  },
-  {
-    prompt: "What is the function of the cell membrane?",
-    options: [
-      "To control cell growth",
-      "To regulate what enters and leaves the cell",
-      "To synthesize proteins",
-      "To store genetic information",
-    ],
-    answerIndex: 1,
-  },
-  {
-    prompt: 'Which organelle is known as the "powerhouse" of the cell?',
-    options: [
-      "Mitochondria",
-      "Chloroplast",
-      "Nucleus",
-      "Endoplasmic reticulum",
-    ],
-    answerIndex: 0,
-  },
-  {
-    prompt: "What is the function of lysosomes?",
-    options: [
-      "To synthesize proteins",
-      "To store genetic information",
-      "To digest and recycle cellular waste",
-      "To regulate cell growth",
-    ],
-    answerIndex: 2,
-  },
-  {
-    prompt: "What is the primary basis of classification in biology?",
-    options: [
-      "Morphology",
-      "Physiology",
-      "Evolutionary relationships",
-      "Habitat",
-    ],
-    answerIndex: 0,
-  },
-  {
-    prompt:
-      "Which level of organization is a group of similar cells that work together?",
-    options: ["Organ", "Tissue", "Organ system", "Organism"],
-    answerIndex: 1,
-  },
-  {
-    prompt: "What is the highest level of organization in living organisms?",
-    options: ["Cell", "Tissue", "Organism", "Ecosystem"],
-    answerIndex: 3,
-  },
-  {
-    prompt: "Which taxonomic rank is more general than genus?",
-    options: ["Family", "Order", "Class", "All of the above"],
-    answerIndex: 3,
-  },
-  {
-    prompt:
-      "The organelle involved in the transport of substances within a cell is?",
-    options: [
-      "Golgi body",
-      "Endoplasmic reticulum",
-      "Ribosome",
-      "Mitochondrion",
-    ],
-    answerIndex: 0,
-  },
-  {
-    prompt: "Thyroxine and adrenaline are examples of hormones which control?",
-    options: [
-      "blood grouping",
-      "tongue rolling",
-      "behavioural patterns",
-      "colour variation",
-    ],
-    answerIndex: 2,
-  },
-  {
-    prompt:
-      "The most important ecological factor in a terrestrial environment is?",
-    options: ["rainfall", "humidity", "wind", "soil"],
-    answerIndex: 3,
-  },
-  {
-    prompt:
-      "Which of the following is not a function of the mammalian skeleton?",
-    options: ["Protection", "respiration", "Transportation", "Support"],
-    answerIndex: 2,
-  },
-  {
-    prompt: "One of the functions of the xylem is?",
-    options: [
-      "strengthening the stem",
-      "manufacturing food",
-      "reducing loss of water",
-      "conducting manufactured food",
-    ],
-    answerIndex: 0,
-  },
-  {
-    prompt: "The internal structure of a leaf that has larger air space is?",
-    options: [
-      "palisade mesophyll",
-      "epidermis",
-      "spongy mesophyll",
-      "vascular bundles",
-    ],
-    answerIndex: 2,
-  },
-  {
-    prompt:
-      "Which of the following tissues does not provide support in flowering plants?",
-    options: ["Collenchyma", "Parenchyma", "Xylem", "Phloem"],
-    answerIndex: 3,
-  },
-  {
-    prompt: "Homeostasis is best described as:",
-    options: [
-      "The process of converting food into energy.",
-      "The regulation of internal conditions of a cell or organism to maintain optimum conditions for function.",
-      "The process by which organisms grow and develop.",
-      "The breakdown of complex molecules into simpler ones.",
-    ],
-    answerIndex: 1,
-  },
-  {
-    prompt:
-      "Which of the following is an example of a negative feedback mechanism?",
-    options: [
-      "A ripe apple producing ethylene gas, which causes other apples to ripen.",
-      "The contraction of the uterus during childbirth, which causes the release of oxytocin to further increase contractions.",
-      "The pancreas releasing insulin to lower blood glucose levels when they rise too high.",
-      "A wound healing as new cells divide to replace damaged ones.",
-    ],
-    answerIndex: 2,
-  },
-  {
-    prompt: "The main osmoregulatory organs in the human body are the:",
-    options: ["Heart", "Liver", "Kidneys", "Lungs"],
-    answerIndex: 2,
-  },
-  {
-    prompt:
-      "Which part of the brain contains osmoreceptors that detect changes in the water potential of the blood?",
-    options: ["Cerebrum", "Cerebellum", "Hypothalamus", "Medulla oblongata"],
-    answerIndex: 2,
-  },
-  {
-    prompt:
-      "According to the modern cell theory, all of the following are true EXCEPT:",
-    options: [
-      "The cell is the basic unit of life.",
-      "All living organisms are composed of one or more cells.",
-      "All new cells arise from pre-existing cells.",
-      "Cells contain genetic material passed to daughter cells during cell division.",
-    ],
-    answerIndex: 3,
-  },
-  {
-    prompt:
-      "Which kingdom is made up of single-celled organisms that lack a nucleus?",
-    options: ["Animalia", "Fungi", "Monera", "Protista"],
-    answerIndex: 2,
-  },
-  {
-    prompt:
-      "One common feature of the fungi, algae, mosses and ferns is that they?",
-    options: [
-      "are photosynthetic",
-      "show alternation of generation",
-      "reproduce by means of conjugation",
-      "have no seeds",
-    ],
-    answerIndex: 3, // E) have no seeds
-  },
-  {
-    prompt: "The cell wall is a component of animal cells.",
-    options: ["True", "False", "-", "-"],
-    answerIndex: 1, // False
-  },
-  {
-    prompt: "Mitochondria are found in both plant and animal cells.",
-    options: ["True", "False", "-", "-"],
-    answerIndex: 0, // True
-  },
-  {
-    prompt: "Lysosomes are responsible for protein synthesis.",
-    options: ["True", "False", "-", "-"],
-    answerIndex: 1, // False
-  },
-  {
-    prompt:
-      "The ______________________ is a network of membranous tubules and cisternae that synthesizes proteins and lipids.",
-    options: [
-      "Nucleus",
-      "Endoplasmic reticulum",
-      "Golgi apparatus",
-      "Mitochondrion",
-    ],
-    answerIndex: 1, // endoplasmic reticulum
-  },
-  {
-    prompt:
-      "The ______________________ is an organelle found in plant cells responsible for photosynthesis.",
-    options: ["Mitochondrion", "Nucleus", "Chloroplast", "Ribosome"],
-    answerIndex: 2, // chloroplast
-  },
-  {
-    prompt: "The major function of contractile vacuole in amoeba is?",
-    options: [
-      "to secrete enzyme to digest food particles",
-      "to store excess food materials",
-      "to excrete nitrogenous waste",
-      "to collect and expel water in the cytoplasm",
-    ],
-    answerIndex: 3, // E) to collect and expel water in the cytoplasm
-  },
-  {
-    prompt: "The mammalian endocrine system is responsible for?",
-    options: [
-      "transmitting impulse",
-      "regulating body temperature",
-      "chemical co-ordination",
-      "the manufacture of blood",
-    ],
-    answerIndex: 2, // D) chemical co-ordination
-  },
-  {
-    prompt: "The basic unit of classification of living things is the",
-    options: ["class", "genus", "kingdom", "species"],
-    answerIndex: 3, // E) species
-  },
-];
+export const biologyQuestions: MCQ[] = [];
 
+// NOTE: the source file had no answer key. All answers were worked out by hand; please verify.
 export const chemistryQuestions: MCQ[] = [
   {
-    prompt: "What is matter composed of?",
-    options: ["Energy", "Atoms and molecules", "Forces", "Particles"],
-    answerIndex: 1,
-  },
-  {
-    prompt: "Which of the following is an example of a solid?",
-    options: ["Water", "Air", "Ice", "Steam"],
-    answerIndex: 2,
-  },
-  {
-    prompt: "What is the process called when a liquid changes to a gas?",
-    options: ["Melting", "Boiling", "Condensation", "Sublimation"],
-    answerIndex: 1,
-  },
-  {
-    prompt:
-      "Which state of matter has particles that are widely spaced and free to move?",
-    options: ["Solid", "Liquid", "Gas", "Plasma"],
-    answerIndex: 2,
-  },
-  {
-    prompt:
-      "What is the smallest unit of matter that still retains the properties of an element?",
-    options: ["Molecule", "Atom", "Compound", "Mixture"],
-    answerIndex: 1,
-  },
-  {
-    prompt:
-      "What separation technique is used to separate a mixture of sand and water?",
-    options: ["Filtration", "Decantation", "Distillation", "Crystallization"],
-    answerIndex: 0,
-  },
-  {
-    prompt:
-      "Which technique is used to separate a mixture of two liquids with different boiling points?",
-    options: ["Filtration", "Distillation", "Chromatography", "Decantation"],
-    answerIndex: 1,
-  },
-  {
-    prompt: "What is the principle behind chromatography?",
+    prompt: "Chemistry is best described as the study of:",
     options: [
-      "Difference in boiling points",
-      "Difference in densities",
-      "Difference in adsorption or partitioning",
-      "Difference in solubility",
-    ],
-    answerIndex: 2,
-  },
-  {
-    prompt: "Which separation technique involves the use of a magnet?",
-    options: [
-      "Filtration",
-      "Magnetic separation",
-      "Decantation",
-      "Distillation",
+      "The structure and functions of living organisms",
+      "The composition, properties and changes of matter",
+      "The movement and behaviour of celestial bodies",
+      "The physical features of the earth",
     ],
     answerIndex: 1,
   },
   {
-    prompt: "What technique is used to separate a mixture of salt and water?",
-    options: ["Filtration", "Distillation", "Crystallization", "Decantation"],
+    prompt: "The production of drugs, fertilizers and cosmetics involves the application of:",
+    options: ["Biology", "Chemistry", "Geography", "Mathematics"],
+    answerIndex: 1,
+  },
+  {
+    prompt:
+      "A student observes that a piece of iron changes colour after being exposed to moist air for several days. This observation demonstrates:",
+    options: [
+      "A physical separation",
+      "A chemical change",
+      "A change of state",
+      "A temporary change",
+    ],
+    answerIndex: 1,
+  },
+  {
+    prompt: "Which of the following pairs of elements and symbols is correctly matched?",
+    options: ["Sodium – S", "Potassium – P", "Iron – Fe", "Silver – Si"],
+    answerIndex: 2,
+  },
+  {
+    prompt: "The symbols Na, K and Fe represent:",
+    options: [
+      "Nitrogen, Krypton and Fluorine",
+      "Sodium, Potassium and Iron",
+      "Sodium, Calcium and Iron",
+      "Nitrogen, Potassium and Iodine",
+    ],
+    answerIndex: 1,
+  },
+  {
+    prompt: "Which of the following elements has a symbol derived from its Latin name?",
+    options: ["Oxygen", "Carbon", "Sodium", "Hydrogen"],
+    answerIndex: 2,
+  },
+  {
+    prompt: "The correct symbols for calcium, chlorine and copper respectively are:",
+    options: ["Ca, Cl, Cu", "C, Ch, Co", "Ca, Cr, Cu", "Cl, Ca, C"],
+    answerIndex: 0,
+  },
+  {
+    prompt: "Which of the following elements is represented by the symbol Sn?",
+    options: ["Sulphur", "Silicon", "Tin", "Sodium"],
+    answerIndex: 2,
+  },
+  {
+    prompt: "Which of the following represents the chemical symbol for mercury?",
+    options: ["Mg", "Mn", "Hg", "H"],
     answerIndex: 2,
   },
   {
     prompt:
-      "What is the smallest unit of an element that retains its properties?",
-    options: ["Molecule", "Atom", "Compound", "Mixture"],
+      "Which apparatus is most suitable for measuring an accurate volume of liquid during an experiment?",
+    options: ["Beaker", "Measuring cylinder", "Evaporating dish", "Test tube"],
     answerIndex: 1,
   },
   {
-    prompt: "What is the mole ratio of hydrogen to oxygen in water (H2O)?",
-    options: ["1:1", "2:1", "1:2", "2:2"],
-    answerIndex: 1,
-  },
-  {
-    prompt: "What is the chemical formula for ammonia?",
-    options: ["NH3", "NH4", "N2H4", "HNO3"],
+    prompt:
+      "A laboratory worker needs to transfer a fixed volume of liquid accurately from one container to another. Which apparatus should be used?",
+    options: ["Pipette", "Funnel", "Watch glass", "Spatula"],
     answerIndex: 0,
   },
   {
-    prompt: "Which equation represents the combustion of methane?",
+    prompt:
+      "Which apparatus is most appropriate for delivering measured volumes of liquid during titration?",
+    options: ["Conical flask", "Burette", "Measuring cylinder", "Beaker"],
+    answerIndex: 1,
+  },
+  {
+    prompt: "Why should chemicals never be tasted in the laboratory?",
     options: [
-      "CH4 + O2 → CO2 + H2O",
-      "CH4 + O2 → CO + H2O",
-      "CH4 + H2O → CO + H2",
-      "CH4 + CO2 → C + H2O",
+      "They may react with laboratory equipment",
+      "They may be toxic or corrosive",
+      "They may lose their chemical properties",
+      "They may become insoluble",
+    ],
+    answerIndex: 1,
+  },
+  {
+    prompt: "Which of the following practices best reduces the risk of laboratory accidents?",
+    options: [
+      "Carrying out experiments without supervision",
+      "Returning unused chemicals to their original containers",
+      "Reading and following experimental instructions",
+      "Smelling chemicals directly to identify them",
+    ],
+    answerIndex: 2,
+  },
+  {
+    prompt: "How many hydrogen atoms are present in one molecule of H₂SO₄?",
+    options: ["1", "2", "4", "7"],
+    answerIndex: 1,
+  },
+  {
+    prompt: "How many oxygen atoms are present in three molecules of CO₂?",
+    options: ["2", "3", "5", "6"],
+    answerIndex: 3,
+  },
+  {
+    prompt: "Which of the following formulae represents calcium oxide?",
+    options: ["CaO", "Ca₂O", "CaO₂", "Ca₂O₃"],
+    answerIndex: 0,
+  },
+  {
+    prompt: "Which of the following compounds contains three different elements?",
+    options: ["NaCl", "H₂O", "H₂SO₄", "CO₂"],
+    answerIndex: 2,
+  },
+  {
+    prompt: "The formula NH₃ represents a compound containing:",
+    options: [
+      "One nitrogen atom and three hydrogen atoms",
+      "Three nitrogen atoms and one hydrogen atom",
+      "Two nitrogen atoms and three hydrogen atoms",
+      "One nitrogen atom and two hydrogen atoms",
     ],
     answerIndex: 0,
   },
   {
-    prompt: "What is the number of atoms in one mole of carbon?",
-    options: ["6.02 × 10^22", "6.02 × 10^23", "12.01 × 10^23", "1.20 × 10^24"],
+    prompt:
+      "In a chemical equation, the substances written on the left-hand side are called:",
+    options: ["Products", "Reactants", "Catalysts", "Residues"],
     answerIndex: 1,
   },
   {
-    prompt: "Atomicity of ozone is",
+    prompt: "What is the coefficient of oxygen in the balanced equation below?\n2Mg + O₂ → 2MgO",
     options: ["1", "2", "3", "4"],
-    answerIndex: 2,
-  },
-  {
-    prompt: "There are basic particles from which matter could be made except",
-    options: ["salt", "Atom", "ion", "molecules"],
     answerIndex: 0,
   },
   {
-    prompt:
-      "Sieving is a technique used to separate mixtures containing solid particles of",
-    options: ["small sizes", "large sizes", "the same size", "different sizes"],
-    answerIndex: 3,
-  },
-  {
-    prompt: "What type of bond is formed when two atoms share electrons?",
+    prompt: "Which of the following equations is correctly balanced?",
     options: [
-      "Ionic bond",
-      "Covalent bond",
-      "Hydrogen bond",
-      "Electrostatic bond",
-    ],
-    answerIndex: 1,
-  },
-  {
-    prompt: "Which type of chemical bond involves the transfer of electrons?",
-    options: [
-      "Covalent bond",
-      "Ionic bond",
-      "Hydrogen bond",
-      "Van der Waals bond",
+      "H₂ + O₂ → H₂O",
+      "2H₂ + O₂ → 2H₂O",
+      "H₂ + 2O₂ → H₂O",
+      "2H₂ + 2O₂ → H₂O",
     ],
     answerIndex: 1,
   },
   {
     prompt:
-      "What is the chemical formula for a compound formed between sodium (Na) and chlorine (Cl)?",
-    options: ["NaCl", "Na2Cl", "NaCl2", "Na2Cl3"],
-    answerIndex: 0,
-  },
-  {
-    prompt:
-      "Which of the following compounds is an example of an ionic compound?",
-    options: ["H2O", "CO2", "NaCl", "CH4"],
+      "Which type of chemical reaction occurs when two or more substances combine to form one product?",
+    options: ["Decomposition", "Displacement", "Combination", "Neutralization"],
     answerIndex: 2,
   },
   {
-    prompt:
-      "What type of bond is responsible for the attraction between water molecules?",
-    options: [
-      "Ionic bond",
-      "Covalent bond",
-      "Hydrogen bond",
-      "Electrostatic bond",
-    ],
-    answerIndex: 2,
-  },
-  {
-    prompt:
-      "Covalent compounds typically have high melting and boiling points.",
-    options: ["True", "False", "—", "—"],
-    answerIndex: 1,
-  }, // (Kept as MCQ shape; answer is 'False')
-  {
-    prompt: "The percentage of oxygen in Sulphur(IV) oxide (S=32, O=16) is",
-    options: ["5%", "50%", "500%", "25%"],
+    prompt: "Acids produce which ions when dissolved in water?",
+    options: ["Hydroxide ions", "Hydrogen ions", "Chloride ions", "Sodium ions"],
     answerIndex: 1,
   },
   {
-    prompt: "The empirical formula of C6H6 is",
-    options: ["CH", "C3H3", "C6H6", "3CH"],
-    answerIndex: 0,
-  },
-  {
-    prompt: "A molecule of Neon is",
-    options: ["diatomic", "Ionic", "positively charged", "monatomic"],
-    answerIndex: 3,
-  },
-  // 6
-  {
-    prompt: "Matter can be created or destroyed.",
-    options: ["True", "False", "-", "-"],
-    answerIndex: 1, // False
-  },
-
-  // 7
-  {
-    prompt: "All matter is made up of atoms.",
-    options: ["True", "False", "-", "-"],
-    answerIndex: 0, // True
-  },
-
-  // 8 (fill-in-the-blanks → generate options)
-  {
-    prompt:
-      "The three main states of matter are __________, __________, and __________.",
-    options: [
-      "solid, liquid, gas",
-      "solid, gas, plasma",
-      "liquid, gas, plasma",
-      "solid, liquid, steam",
-    ],
-    answerIndex: 0,
-  },
-
-  // 9
-  {
-    prompt:
-      "The process of a solid changing directly to a gas is called __________.",
-    options: ["melting", "evaporation", "sublimation", "boiling"],
+    prompt: "A solution that turns blue litmus paper red is most likely:",
+    options: ["Alkaline", "Neutral", "Acidic", "Saline"],
     answerIndex: 2,
   },
-
-  // 10
   {
-    prompt: "Matter is anything that has __________ and occupies space.",
-    options: ["mass", "energy", "volume", "density"],
-    answerIndex: 0,
-  },
-
-  // 16
-  {
-    prompt:
-      "Decantation is a technique used to separate a mixture of two liquids with different densities.",
-    options: ["True", "False", "-", "-"],
-    answerIndex: 0, // True
-  },
-
-  // 17
-  {
-    prompt: "Filtration is used to separate a mixture of two solids.",
-    options: ["True", "False", "-", "-"],
-    answerIndex: 1, // False
-  },
-
-  // 18
-  {
-    prompt:
-      "The technique of __________ is used to separate a mixture of two or more liquids based on their boiling points.",
-    options: ["distillation", "filtration", "chromatography", "evaporation"],
-    answerIndex: 0,
-  },
-
-  // 19
-  {
-    prompt:
-      "__________ is a technique used to separate a mixture of colored substances.",
+    prompt: "A salt is generally produced when:",
     options: [
-      "distillation",
-      "filtration",
-      "chromatography",
-      "crystallization",
+      "An acid reacts with a base",
+      "Two metals are mixed",
+      "Water reacts with oxygen",
+      "A metal is heated without oxygen",
     ],
+    answerIndex: 0,
+  },
+  {
+    prompt: "Which of the following is a basic salt?",
+    options: ["Mg(OH)Cl", "NaCl", "KNO₃", "H₂SO₄"],
+    answerIndex: 0,
+  },
+  {
+    prompt: "A chemical symbol written with two letters must have:",
+    options: [
+      "Both letters written in capital letters",
+      "The first letter in capital and the second in small letter",
+      "Both letters written in small letters",
+      "The second letter written before the first",
+    ],
+    answerIndex: 1,
+  },
+  {
+    prompt:
+      "In the equation below, what is the sum of the coefficients after balancing?\nFe + O₂ → Fe₂O₃",
+    options: ["7", "8", "9", "10"],
     answerIndex: 2,
   },
-
-  // 20
+  {
+    prompt: "Which of the following is an acidic salt?",
+    options: ["NaCl", "NaHSO₄", "NaOH", "CaO"],
+    answerIndex: 1,
+  },
+  {
+    prompt: "What is the chemical formula for water?",
+    options: ["CO₂", "H₂O", "NaCl", "O₂"],
+    answerIndex: 1,
+  },
+  {
+    prompt: "What is the chemical formula for oxygen gas?",
+    options: ["O", "O₂", "O₃", "CO₂"],
+    answerIndex: 1,
+  },
+  {
+    prompt: "The substances that take part in a chemical reaction are called:",
+    options: ["Products", "Reactants", "Mixtures", "Solutions"],
+    answerIndex: 1,
+  },
+  {
+    prompt: "The substances formed after a chemical reaction are called:",
+    options: ["Reactants", "Elements", "Products", "Solvents"],
+    answerIndex: 2,
+  },
   {
     prompt:
-      "A mixture of iron filings and sand can be separated using __________.",
+      "Balancing a chemical equation means making the number of atoms ______ on both sides.",
+    options: ["Different", "Equal", "Smaller", "Greater"],
+    answerIndex: 1,
+  },
+  {
+    prompt: "What are the products of an acid-base neutralization reaction?",
     options: [
-      "filtration",
-      "decantation",
-      "chromatography",
-      "magnetic separation",
+      "Salt and water",
+      "Oxygen and hydrogen",
+      "Oil and water",
+      "Carbon and oxygen",
     ],
-    answerIndex: 3,
+    answerIndex: 0,
   },
-
-  // 26
   {
-    prompt:
-      "The molecular formula of a compound shows the simplest whole-number ratio of atoms.",
-    options: ["True", "False", "-", "-"],
-    answerIndex: 1, // False
+    prompt: "Which of the following is an example of an acid salt?",
+    options: ["NaHSO₄", "NaCl", "NaOH", "CaO"],
+    answerIndex: 0,
   },
-
-  // 27
   {
-    prompt: "One mole of any substance contains the same number of particles.",
-    options: ["True", "False", "-", "-"],
-    answerIndex: 0, // True
+    prompt: "A burette is commonly used in:",
+    options: ["Titration", "Cooking", "Filtration", "Heating"],
+    answerIndex: 0,
   },
-
-  // 39
   {
-    prompt:
-      "If the relative molecular mass of CH2O is 60, calculate its empirical formula. (C=12, H=1, O=16)",
-    options: ["4", "1", "2", "3"],
-    answerIndex: 2, // 2
+    prompt: "A chemical formula represents:",
+    options: [
+      "The name of a laboratory",
+      "The composition of a substance",
+      "The colour of a substance",
+      "The weight of an element",
+    ],
+    answerIndex: 1,
+  },
+  {
+    prompt: "Which of the following is an example of an acid?",
+    options: [
+      "Sodium hydroxide",
+      "Hydrochloric acid",
+      "Calcium oxide",
+      "Sodium chloride",
+    ],
+    answerIndex: 1,
   },
 ];
 
+// The source numbered two different questions "37", so this array has 41 items (source order kept).
+// CHECK: Q10 and Q22 have answers in the key that look doubtful (see inline comments).
 export const economicsQuestions: MCQ[] = [
   {
-    prompt:
-      "What happens to the demand curve when the price of a complementary good increases?",
-    options: [
-      "Shifts to the right",
-      "Shifts to the left",
-      "Remains unchanged",
-      "Becomes steeper",
-    ],
-    answerIndex: 1,
+    prompt: "______ simply means the desire to own goods or services.",
+    options: ["Want", "Scarcity", "Demand", "Scale of preference"],
+    answerIndex: 0,
   },
   {
-    prompt: "Which of the following is a determinant of supply?",
+    prompt: "One of the advantages of scale of preference is that:",
     options: [
-      "Consumer preferences",
-      "Income levels",
-      "Production costs",
-      "Price of substitutes",
+      "it is an Economics term",
+      "it promotes the principles of demand",
+      "it facilitates supply",
+      "it helps an individual to make rational choices",
     ],
-    answerIndex: 2,
+    answerIndex: 3,
   },
   {
-    prompt: "At the equilibrium price, the quantity demanded is:",
-    options: [
-      "Greater than the quantity supplied",
-      "Less than the quantity supplied",
-      "Equal to the quantity supplied",
-      "Unrelated to the quantity supplied",
-    ],
-    answerIndex: 2,
+    prompt: "______ involves decision making as a result of numerous human wants.",
+    options: ["Demand", "Supply", "Want", "Choice"],
+    answerIndex: 3,
   },
   {
     prompt:
-      "What is the effect of a price ceiling set below the equilibrium price?",
-    options: [
-      "Surplus",
-      "Shortage",
-      "No change in market outcome",
-      "Increase in supply",
-    ],
+      "______ refers to the list of individual wants in order of their relative importance.",
+    options: ["Scarcity", "Scale of preference", "Production", "List"],
     answerIndex: 1,
   },
   {
-    prompt: "What is the primary goal of a firm in the production process?",
-    options: [
-      "To maximize revenue",
-      "To minimize costs",
-      "To maximize profits",
-      "To maximize output",
-    ],
-    answerIndex: 2,
+    prompt: "Scale of preference leads to efficient utilization of ______.",
+    options: ["Limited available resources", "Work", "Supply", "Money"],
+    answerIndex: 0,
   },
   {
-    prompt:
-      "Which of the following is a characteristic of the short run in production?",
-    options: [
-      "All inputs are variable",
-      "Some inputs are fixed",
-      "Technology is changing",
-      "Output is constant",
-    ],
+    prompt: "Economics is considered a ______.",
+    options: ["Social science", "Business science", "An art", "None of the above"],
+    answerIndex: 0,
+  },
+  {
+    prompt: "The study of a small unit of the economy is known as ______.",
+    options: ["Mini Economics", "Micro Economics", "Modern Economy", "Small Economy"],
     answerIndex: 1,
   },
   {
-    prompt: "The law of diminishing marginal returns states that:",
-    options: [
-      "As more inputs are added, output increases at an increasing rate",
-      "As more inputs are added, output increases at a decreasing rate",
-      "As more inputs are added, output remains constant",
-      "As more inputs are added, output decreases",
-    ],
-    answerIndex: 1,
+    prompt: "The branches of Economics include:",
+    options: ["Macro Economics", "Economic Development", "Demand", "None of the above"],
+    answerIndex: 0,
   },
   {
-    prompt: "Which of the following is a measure of productivity?",
+    prompt: "Why do we study economics?",
     options: [
-      "Total output",
-      "Average output per worker",
-      "Marginal output",
-      "Total revenue",
-    ],
-    answerIndex: 1,
-  },
-  {
-    prompt: "What is the primary function of money in an economy?",
-    options: [
-      "Store of value",
-      "Medium of exchange",
-      "Unit of account",
+      "Production",
+      "Allocation of scarce resources",
+      "To study human wants",
       "All of the above",
     ],
     answerIndex: 3,
   },
   {
-    prompt: "Which of the following is a characteristic of fiat money?",
-    options: [
-      "Backed by gold or silver",
-      "Issued by commercial banks",
-      "Has intrinsic value",
-      "Declared legal tender by government",
-    ],
-    answerIndex: 3,
+    prompt: "______ refers to the need that is left unsatisfied.",
+    options: ["Opportunity cost", "Choice", "Unsatisfied need", "Unvalued need"],
+    answerIndex: 0,
   },
   {
-    prompt: "What is the main purpose of the central bank's monetary policy?",
+    prompt: "______, ______ and ______ constitute the basic economic problem of a nation.",
     options: [
-      "To control inflation",
-      "To regulate commercial banks",
-      "To manage government debt",
-      "To stabilize exchange rates",
+      "What to produce, how to produce and for whom to produce",
+      "Economics, want and need",
+      "Scarcity, need and want",
+      "No idea",
     ],
     answerIndex: 0,
   },
   {
-    prompt: "Which of the following is a component of the money supply?",
+    prompt: "Which of these is a type of economic system?",
+    options: ["Capitalism", "Totalitarianism", "Democracy", "Demand"],
+    answerIndex: 0,
+  },
+  {
+    prompt: "Which economic system is Nigeria practicing?",
+    options: ["Capitalism", "Mixed Economy", "Demand and supply", "All of the above"],
+    answerIndex: 1,
+  },
+  {
+    prompt: "______ control all or most means of production in a capitalist economic system.",
+    options: ["Private individuals", "Government", "Paramount rulers", "None of the above"],
+    answerIndex: 0,
+  },
+  {
+    prompt:
+      "An economic system whereby the government controls all or most means of production is called ______.",
+    options: ["Socialism", "Mixed economy", "Supply", "No idea"],
+    answerIndex: 0,
+  },
+  {
+    prompt: "One of these is an advantage of capitalism:",
     options: [
-      "Coins and currency",
-      "Demand deposits",
-      "Time deposits",
+      "It is self regulatory",
+      "It is controlled by the government",
+      "It is totalitarian in nature",
       "All of the above",
     ],
-    answerIndex: 3,
+    answerIndex: 0,
   },
   {
-    prompt: "Which of the following is NOT a factor of production?",
-    options: ["Land", "Labor", "Capital", "Money"],
-    answerIndex: 3,
-  },
-  {
-    prompt: "What is the reward for the factor of production 'Land'?",
-    options: ["Wages", "Rent", "Interest", "Profit"],
+    prompt: "______ type of economic system is not profit oriented.",
+    options: ["Capitalism", "Socialism", "Mixed economy", "Economic system"],
     answerIndex: 1,
   },
   {
-    prompt: "Which factor of production involves human effort and skill?",
-    options: ["Land", "Labor", "Capital", "Entrepreneurship"],
-    answerIndex: 1,
+    prompt: "Which economic system encourages equitable distribution of resources and income?",
+    options: ["Capitalism", "Democracy", "Socialism", "None of the above"],
+    answerIndex: 2,
+  },
+  {
+    prompt: "Which economic system suppresses individual initiative?",
+    options: ["Socialism", "Capitalism", "Mixed economy", "Plutocracy"],
+    answerIndex: 0,
   },
   {
     prompt:
-      "What is the main function of the factor of production 'Entrepreneurship'?",
-    options: [
-      "To manage resources",
-      "To provide finance",
-      "To innovate and take risks",
-      "To produce goods",
-    ],
+      "An economic system in which all means of production are controlled by the private and the public sector is known as ______.",
+    options: ["Socialism", "Oligarchy", "Mixed economy", "Capitalism"],
     answerIndex: 2,
   },
   {
     prompt:
-      "Which of the following is an example of the factor of production 'Capital'?",
+      "In a mixed economic system, decisions of what to produce, where to produce and whom to produce for are taken by ______.",
     options: [
-      "A factory building",
-      "A skilled worker",
-      "A piece of land",
-      "A natural resource",
+      "The private and public sector",
+      "Forces of demand and supply",
+      "The government",
+      "Marketers",
     ],
     answerIndex: 0,
   },
   {
-    prompt: "What is the primary function of a commercial bank?",
+    // CHECK: the key says "Mixed Economy"; this question looks flawed (possibly a missing "not").
+    prompt: "Which economic system encourages economic and political instability?",
+    options: ["Mixed Economy", "Capitalism", "Democracy", "Socialism"],
+    answerIndex: 0,
+  },
+  {
+    prompt: "Which of these is a feature of capitalism?",
     options: [
-      "To manage government finances",
-      "To provide loans to businesses",
-      "To accept deposits and make loans",
-      "To regulate monetary policy",
+      "There are many producers as well as many buyers",
+      "It is owned by the government",
+      "It is not profit oriented",
+      "None of the above",
     ],
+    answerIndex: 0,
+  },
+  {
+    prompt: "The transformation of raw materials into finished goods is known as ______.",
+    options: ["Production", "Demand", "Distribution", "Goods and services"],
+    answerIndex: 0,
+  },
+  {
+    prompt: "______ is the creation of utility.",
+    options: ["Distribution", "Wealth", "Supply", "Production"],
+    answerIndex: 3,
+  },
+  {
+    prompt:
+      "The combination of the capitalist economic system and the socialist economic system is called ______.",
+    options: ["Capitalism", "Socialism", "Mixed economy", "All of the above"],
     answerIndex: 2,
   },
   {
-    prompt: "Which of the following is a type of bank account?",
+    prompt:
+      "______ deals with the study of the aggregate economic problem of the society at large.",
+    options: ["Consumption", "Macroeconomics", "Microeconomics", "Scale of preference"],
+    answerIndex: 1,
+  },
+  {
+    prompt:
+      "Which stage of production involves extraction of raw materials from the sea or soil?",
+    options: ["The indirect stage", "Primary production", "Tertiary production", "None of the above"],
+    answerIndex: 1,
+  },
+  {
+    prompt:
+      "______ production takes place when a family produces goods and services merely to satisfy its wants and not for sale.",
+    options: ["Secondary production", "Direct production", "Indirect production", "None of the above"],
+    answerIndex: 1,
+  },
+  {
+    prompt: "______ is a free gift of nature.",
+    options: ["Building", "Land", "Man", "Demand"],
+    answerIndex: 1,
+  },
+  {
+    prompt: "The reward for land is ______.",
+    options: ["Building", "Rent", "Capital", "All of the above"],
+    answerIndex: 1,
+  },
+  {
+    prompt: "Which of these is considered an agent of production?",
+    options: ["Land", "Labour", "Capital", "All of the above"],
+    answerIndex: 3,
+  },
+  {
+    prompt: "The supply of ______ is fixed by nature.",
+    options: ["Labour", "Money", "Land", "Capital"],
+    answerIndex: 2,
+  },
+  {
+    prompt: "Which of these is an importance of capital?",
+    options: ["It aids production", "It is fixed", "It fluctuates", "No idea"],
+    answerIndex: 0,
+  },
+  {
+    prompt: "Interest is the reward for ______.",
+    options: ["Capital", "Labour", "Entrepreneur", "Land"],
+    answerIndex: 0,
+  },
+  {
+    prompt: "The reward for labour is ______.",
+    options: ["Wage", "Rent", "Capital", "Money"],
+    answerIndex: 0,
+  },
+  {
+    prompt:
+      "Goods and services that can satisfy consumers' immediate wants are called ______.",
+    options: ["Consumer goods", "Immediate goods", "Secondary goods", "All of the above"],
+    answerIndex: 0,
+  },
+  {
+    prompt:
+      "Goods and services meant for the production of further goods and services are known as ______.",
+    options: ["Consumer goods", "Primary goods", "Barter", "Capital goods"],
+    answerIndex: 3,
+  },
+  {
+    prompt:
+      "Which stage of production involves the distribution of goods produced to the final consumers?",
     options: [
-      "Current account",
-      "Savings account",
-      "Fixed deposit account",
+      "Tertiary production",
+      "Secondary production",
+      "Primary production",
       "All of the above",
     ],
-    answerIndex: 3,
-  },
-  {
-    prompt: "What is the purpose of the reserve requirement for banks?",
-    options: [
-      "To ensure liquidity",
-      "To control inflation",
-      "To manage risk",
-      "To increase profits",
-    ],
     answerIndex: 0,
-  },
-  {
-    prompt: "Which of the following is a service provided by banks?",
-    options: [
-      "Credit cards",
-      "Debit cards",
-      "Online banking",
-      "All of the above",
-    ],
-    answerIndex: 3,
   },
   {
     prompt:
-      "What is the role of a central bank in relation to commercial banks?",
-    options: [
-      "To regulate and supervise",
-      "To provide loans to customers",
-      "To manage government finances",
-      "To set interest rates for loans",
-    ],
-    answerIndex: 0,
-  },
-  {
-    prompt: "What is the main characteristic of a market economy?",
-    options: [
-      "Government control of production",
-      "Private ownership and free markets",
-      "Central planning of resource allocation",
-      "Equal distribution of income",
-    ],
+      "In a socialist economic system, ______ owns and controls all or most means of production.",
+    options: ["The people", "The government", "The production manager", "The owners"],
     answerIndex: 1,
   },
   {
     prompt:
-      "Which economic system is characterized by government ownership of the means of production?",
-    options: [
-      "Capitalism",
-      "Socialism",
-      "Mixed economy",
-      "Traditional economy",
-    ],
-    answerIndex: 1,
-  },
-  {
-    prompt:
-      "What is the term for an economic system that combines elements of both capitalism and socialism?",
-    options: [
-      "Mixed economy",
-      "Command economy",
-      "Market economy",
-      "Traditional economy",
-    ],
-    answerIndex: 0,
-  },
-  {
-    prompt:
-      "In which economic system are decisions made based on customs and traditions?",
-    options: [
-      "Market economy",
-      "Command economy",
-      "Traditional economy",
-      "Mixed economy",
-    ],
-    answerIndex: 2,
-  },
-  {
-    prompt: "What is the primary goal of a socialist economic system?",
-    options: [
-      "To maximize profits",
-      "To promote economic growth",
-      "To reduce income inequality",
-      "To increase government revenue",
-    ],
-    answerIndex: 2,
-  },
-  {
-    prompt: "What is the fundamental problem of economics?",
-    options: ["Scarcity", "Poverty", "Inequality", "Unemployment"],
-    answerIndex: 0,
-  },
-  {
-    prompt:
-      "What is the term for the value of the next best alternative given up when a choice is made?",
-    options: ["Opportunity cost", "Marginal cost", "Total cost", "Fixed cost"],
-    answerIndex: 0,
-  },
-  {
-    prompt:
-      "What is the concept that describes the relationship between the price of a good and the quantity demanded?",
-    options: [
-      "Law of demand",
-      "Law of supply",
-      "Law of diminishing returns",
-      "Law of increasing returns",
-    ],
-    answerIndex: 0,
-  },
-  {
-    prompt:
-      "What is the term for the study of the behavior of individual economic units, such as households and firms?",
-    options: [
-      "Macroeconomics",
-      "Microeconomics",
-      "Econometrics",
-      "International trade",
-    ],
-    answerIndex: 1,
-  },
-  {
-    prompt:
-      "What is the concept that describes the idea that people make decisions based on available information?",
-    options: [
-      "Rational self-interest",
-      "Marginal analysis",
-      "Opportunity cost",
-      "Comparative advantage",
-    ],
-    answerIndex: 0,
-  },
-  {
-    prompt: "What is the main advantage of a sole proprietorship?",
-    options: [
-      "Limited liability",
-      "Easy to set up",
-      "Access to large capital",
-      "Permanent existence",
-    ],
-    answerIndex: 1,
-  },
-  {
-    prompt: "Which of the following is a disadvantage of a partnership?",
-    options: [
-      "Shared decision-making",
-      "Unlimited liability",
-      "Limited capital",
-      "All of the above",
-    ],
-    answerIndex: 3,
-  },
-  {
-    prompt:
-      "What is the term for the process of dividing profits among partners in a partnership?",
-    options: [
-      "Profit sharing",
-      "Loss sharing",
-      "Capital contribution",
-      "Management sharing",
-    ],
-    answerIndex: 0,
-  },
-  {
-    prompt:
-      "How does a sole proprietorship differ from a partnership in terms of ownership?",
-    options: [
-      "Multiple owners vs one owner",
-      "One owner vs multiple owners",
-      "Limited vs unlimited liability",
-      "Formal vs informal business",
-    ],
-    answerIndex: 1,
-  },
-  {
-    prompt: "What is the primary concern of economics?",
-    options: [
-      "Studying human behavior",
-      "Analyzing market trends",
-      "Understanding the allocation of scarce resources",
-      "Examining government policies",
-    ],
-    answerIndex: 2,
-  },
-  {
-    prompt: "Which of the following is a reason why economics is important?",
-    options: [
-      "It helps individuals make informed financial decisions",
-      "It provides a framework for understanding global politics",
-      "It enables governments to control the economy",
-      "It promotes social inequality",
-    ],
-    answerIndex: 0,
-  },
-  {
-    prompt: "What is the term for the study of the economy as a whole?",
-    options: [
-      "Microeconomics",
-      "Macroeconomics",
-      "Econometrics",
-      "International trade",
-    ],
-    answerIndex: 1,
-  },
-  {
-    prompt: "How does economics contribute to decision-making?",
-    options: [
-      "By providing a framework for analyzing costs and benefits",
-      "By promoting emotional decision-making",
-      "By ignoring market trends",
-      "By focusing solely on profits",
-    ],
+      "______ refers to the limited available resources used in satisfying human wants.",
+    options: ["Scarcity", "Capitalism", "Production", "Want"],
     answerIndex: 0,
   },
 ];
 
+// Answers come from the key in the source file.
 export const governmentQuestions: MCQ[] = [
   {
-    prompt: "What is the concept of sovereignty referring to?",
-    options: [
-      "The power of individuals to make decisions",
-      "The authority of a state to govern itself independently",
-      "The legitimacy of a government's actions",
-      "The influence of international organizations on domestic policies",
-    ],
+    prompt: "Government can be defined as the institution responsible for ______.",
+    options: ["making profits", "making and enforcing laws", "selling goods", "producing food"],
     answerIndex: 1,
   },
   {
-    prompt: "Which of the following is a characteristic of legitimate power?",
-    options: [
-      "It is based on coercion and force",
-      "It is based on the consent and acceptance of those being governed",
-      "It is based on the wealth and resources of the ruler",
-      "It is based on the ruler's personal charisma",
-    ],
-    answerIndex: 1,
-  },
-  {
-    prompt: "What is the main difference between power and authority?",
-    options: [
-      "Power is based on force, while authority is based on legitimacy",
-      "Power is based on influence, while authority is based on coercion",
-      "Power is a broader concept than authority",
-      "Authority is a type of power that is widely accepted and recognized",
-    ],
-    answerIndex: 3,
-  },
-  {
-    prompt:
-      "Which of the following is a source of legitimacy for a government?",
-    options: [
-      "Democratic elections",
-      "Traditional monarchies",
-      "Charismatic leadership",
-      "All of the above",
-    ],
-    answerIndex: 3,
-  },
-  {
-    prompt: "What is the primary purpose of a government?",
-    options: [
-      "To promote economic growth",
-      "To protect individual rights and freedoms",
-      "To provide public goods and services",
-      "To maintain law and order and ensure public welfare",
-    ],
-    answerIndex: 3,
-  },
-  {
-    prompt: "Which of the following is a function of government?",
-    options: [
-      "Regulating private businesses",
-      "Providing public education",
-      "Maintaining national defense",
-      "All of the above",
-    ],
-    answerIndex: 3,
-  },
-  {
-    prompt: "What is the scope of government activities?",
-    options: [
-      "Limited to national defense and foreign policy",
-      "Limited to economic regulation and public services",
-      "Encompasses all aspects of public life, including economy, society, and individual rights",
-      "Limited to law enforcement and justice",
-    ],
+    prompt: "Which of the following is a feature of a state?",
+    options: ["Religion", "Language", "Sovereignty", "Political party"],
     answerIndex: 2,
   },
   {
     prompt:
-      "Which of the following is an example of a government's protective function?",
+      "The four essential elements of a state are population, territory, government and ______.",
+    options: ["democracy", "sovereignty", "constitution", "election"],
+    answerIndex: 1,
+  },
+  {
+    prompt: "The main purpose of government is to ______.",
     options: [
-      "Providing subsidies to farmers",
-      "Regulating environmental pollution",
-      "Maintaining a police force to prevent crime",
-      "Promoting economic development through investment",
+      "promote the welfare of citizens",
+      "favour political parties",
+      "control private businesses",
+      "prevent education",
     ],
+    answerIndex: 0,
+  },
+  {
+    prompt: "Which of the following is NOT a function of government?",
+    options: [
+      "Maintaining law and order",
+      "Providing security",
+      "Protecting citizens",
+      "Encouraging lawlessness",
+    ],
+    answerIndex: 3,
+  },
+  {
+    prompt: "The three arms of government are the executive, legislature and ______.",
+    options: ["police", "judiciary", "political parties", "civil service"],
+    answerIndex: 1,
+  },
+  {
+    prompt: "The arm of government responsible for making laws is the ______.",
+    options: ["executive", "judiciary", "legislature", "police"],
     answerIndex: 2,
   },
   {
-    prompt: "What is the key characteristic of a capitalist economic system?",
+    prompt: "The judiciary is responsible for ______.",
+    options: ["interpreting laws", "conducting elections", "making laws", "collecting taxes"],
+    answerIndex: 0,
+  },
+  {
+    prompt: "The executive arm of government is responsible for ______.",
     options: [
-      "Government ownership of the means of production",
-      "Private ownership of the means of production and free markets",
-      "Central planning of resource allocation",
-      "Equal distribution of income",
+      "interpreting laws",
+      "implementing laws",
+      "making constitutions",
+      "conducting court cases",
     ],
     answerIndex: 1,
   },
   {
-    prompt:
-      "Which economic system aims to reduce income inequality through government intervention?",
+    prompt: "A constitution is a body of ______.",
     options: [
-      "Capitalism",
-      "Socialism",
-      "Mixed economy",
-      "Traditional economy",
+      "traditional beliefs",
+      "fundamental laws and principles",
+      "religious practices",
+      "political speeches",
     ],
     answerIndex: 1,
   },
   {
-    prompt:
-      "What is the term for an economic system that combines elements of both capitalism and socialism?",
+    prompt: "A political party is an organised group of people with similar ______.",
+    options: ["occupations", "political interests and ideas", "religions", "family backgrounds"],
+    answerIndex: 1,
+  },
+  {
+    prompt: "The major aim of a political party is to ______.",
     options: [
-      "Mixed economy",
-      "Command economy",
-      "Market economy",
-      "Traditional economy",
+      "overthrow every government",
+      "gain political power through elections",
+      "stop political activities",
+      "control religious institutions",
+    ],
+    answerIndex: 1,
+  },
+  {
+    prompt: "A political party that controls the government is called the ______.",
+    options: ["opposition party", "pressure group", "ruling party", "minority group"],
+    answerIndex: 2,
+  },
+  {
+    prompt: "A party that challenges the policies of the ruling party is known as the ______.",
+    options: ["ruling party", "opposition party", "electoral commission", "cabinet"],
+    answerIndex: 1,
+  },
+  {
+    prompt:
+      "A political system in which only one political party is legally allowed to operate is called ______.",
+    options: ["multi-party system", "two-party system", "one-party system", "federal system"],
+    answerIndex: 2,
+  },
+  {
+    prompt:
+      "A political system in which two major parties dominate political activities is called ______.",
+    options: ["one-party system", "two-party system", "multi-party system", "parliamentary system"],
+    answerIndex: 1,
+  },
+  {
+    prompt: "Which of the following is a function of political parties?",
+    options: [
+      "Educating voters politically",
+      "Preventing elections",
+      "Abolishing the constitution",
+      "Encouraging dictatorship",
     ],
     answerIndex: 0,
   },
   {
     prompt:
-      "Which of the following countries is an example of a mixed economy?",
-    options: [
-      "United States (capitalist)",
-      "China (socialist)",
-      "Sweden (social democratic)",
-      "Nigeria",
-    ],
+      "The process through which a political party selects its candidates for an election is called ______.",
+    options: ["impeachment", "nomination", "adjudication", "referendum"],
+    answerIndex: 1,
+  },
+  {
+    prompt: "A political party's official statement of policies and objectives is called its ______.",
+    options: ["manifesto", "constitution", "decree", "judgment"],
+    answerIndex: 0,
+  },
+  {
+    prompt: "Which of the following is NOT a political party?",
+    options: ["APC", "PDP", "Labour Party", "NAFDAC"],
     answerIndex: 3,
   },
   {
-    prompt: "What is the characteristic of a unitary system of government?",
+    prompt: "Democracy is best defined as government ______.",
     options: [
-      "Power is divided between central and regional governments",
-      "Power is concentrated in the central government",
-      "Power is held by regional governments",
-      "Power is shared between the president and parliament",
-    ],
-    answerIndex: 1,
-  },
-  {
-    prompt:
-      "Which system of government has a loose alliance of states with a weak central government?",
-    options: ["Unitary", "Federal", "Confederal", "Presidential"],
-    answerIndex: 2,
-  },
-  {
-    prompt:
-      "What is the form of government in which the head of state is not a monarch, but an elected or appointed official?",
-    options: ["Monarchical", "Republican", "Authoritarian", "Totalitarian"],
-    answerIndex: 1,
-  },
-  {
-    prompt:
-      "Which system of government has a directly elected president who serves as both head of state and head of government?",
-    options: ["Parliamentary", "Presidential", "Unitary", "Confederal"],
-    answerIndex: 1,
-  },
-  {
-    prompt: "Which organ of government is responsible for making laws?",
-    options: ["Executive", "Legislature", "Judiciary", "Bureaucracy"],
-    answerIndex: 1,
-  },
-  {
-    prompt:
-      "Which organ of government is headed by the president or prime minister?",
-    options: ["Legislature", "Executive", "Judiciary", "Administration"],
-    answerIndex: 1,
-  },
-  {
-    prompt: "What is the primary function of the judiciary?",
-    options: [
-      "To make laws",
-      "To enforce laws",
-      "To interpret laws",
-      "To implement policies",
+      "by military officers",
+      "by the wealthy",
+      "by the people",
+      "by traditional rulers",
     ],
     answerIndex: 2,
   },
   {
-    prompt:
-      "Which organ of government is responsible for implementing policies and administering the government?",
-    options: ["Executive", "Legislature", "Judiciary", "Civil Service"],
-    answerIndex: 0,
-  },
-  {
-    prompt:
-      "What is the term for the legal status of being a member of a particular country?",
-    options: ["Nationality", "Citizenship", "Residency", "Alienage"],
+    prompt: "The word democracy originated from which language?",
+    options: ["Latin", "Greek", "French", "English"],
     answerIndex: 1,
   },
   {
-    prompt: "Which of the following is a fundamental right of citizens?",
-    options: [
-      "Right to vote",
-      "Right to work",
-      "Right to education",
-      "All of the above",
-    ],
-    answerIndex: 3,
-  },
-  {
-    prompt: "What is an example of an obligation of citizens?",
-    options: [
-      "Paying taxes",
-      "Voting in elections",
-      "Serving in the military",
-      "All of the above",
-    ],
-    answerIndex: 3,
-  },
-  {
-    prompt: "Which of the following is a way to acquire citizenship?",
-    options: ["Birth", "Naturalization", "Descent", "All of the above"],
-    answerIndex: 3,
-  },
-  {
-    prompt:
-      "What is the term for the sphere of voluntary associations, organizations, and movements that exist between the state and the market?",
-    options: [
-      "Civil society",
-      "Pressure group",
-      "Interest group",
-      "Social movement",
-    ],
+    prompt: "The two Greek words from which democracy originated are ______.",
+    options: ["demos and kratos", "demo and cracy", "demos and polis", "kratos and polis"],
     answerIndex: 0,
   },
   {
-    prompt: "Which of the following is an example of a pressure group?",
+    prompt: "One major feature of democracy is ______.",
     options: [
-      "Trade union",
-      "Business association",
-      "Non-governmental organization (NGO)",
-      "All of the above",
-    ],
-    answerIndex: 3,
-  },
-  {
-    prompt: "What is the primary goal of pressure groups?",
-    options: [
-      "To influence government policy",
-      "To provide public services",
-      "To promote economic growth",
-      "To educate the public",
-    ],
-    answerIndex: 0,
-  },
-  {
-    prompt: "Which of the following is a function of civil society?",
-    options: [
-      "Promoting civic engagement",
-      "Providing social services",
-      "Advocating for human rights",
-      "All of the above",
-    ],
-    answerIndex: 3,
-  },
-  {
-    prompt: "What is the primary role of INEC in Nigeria?",
-    options: [
-      "To conduct elections",
-      "To appoint government officials",
-      "To make laws",
-      "To enforce laws",
-    ],
-    answerIndex: 0,
-  },
-  {
-    prompt: "Which of the following is an example of electoral malpractice?",
-    options: [
-      "Voter registration",
-      "Vote buying",
-      "Campaign financing",
-      "Election observation",
+      "absence of elections",
+      "freedom of expression",
+      "military rule",
+      "hereditary leadership",
     ],
     answerIndex: 1,
   },
   {
-    prompt: "What is the term for the process of voting in an election?",
-    options: ["Polling", "Campaigning", "Registration", "Accreditation"],
+    prompt: "In a democratic system, political power belongs to ______.",
+    options: ["the army", "the people", "traditional rulers alone", "wealthy individuals"],
+    answerIndex: 1,
+  },
+  {
+    prompt:
+      "The principle that everybody, including government officials, is subject to the law is called ______.",
+    options: [
+      "separation of powers",
+      "rule of law",
+      "dictatorship",
+      "political supremacy",
+    ],
+    answerIndex: 1,
+  },
+  {
+    prompt: "The right of citizens to vote and be voted for is known as ______.",
+    options: ["franchise", "sovereignty", "citizenship", "nationalism"],
     answerIndex: 0,
   },
   {
     prompt:
-      "Which of the following is a responsibility of INEC in ensuring free and fair elections?",
+      "A system of democracy in which citizens elect representatives to govern on their behalf is called ______.",
     options: [
-      "Conducting voter registration",
-      "Announcing election results",
-      "Investigating electoral malpractices",
-      "All of the above",
-    ],
-    answerIndex: 3,
-  },
-  {
-    prompt:
-      "What is the principle of separating power among different branches of government intended to achieve?",
-    options: [
-      "Concentration of power",
-      "Checks and balances",
-      "Efficient decision-making",
-      "Reduced accountability",
+      "direct democracy",
+      "representative democracy",
+      "military democracy",
+      "traditional democracy",
     ],
     answerIndex: 1,
   },
   {
-    prompt: "Which of the following is a key aspect of the rule of law?",
+    prompt: "Which of the following is an advantage of democracy?",
     options: [
-      "Arbitrary exercise of power",
-      "Equality before the law",
-      "Disregard for individual rights",
-      "Lack of transparency",
+      "Encourages political participation",
+      "Promotes dictatorship",
+      "Prevents freedom",
+      "Encourages oppression",
+    ],
+    answerIndex: 0,
+  },
+  {
+    prompt: "One major problem of democracy in Nigeria is ______.",
+    options: [
+      "political violence",
+      "freedom of speech",
+      "regular elections",
+      "political participation",
+    ],
+    answerIndex: 0,
+  },
+  {
+    prompt:
+      "Pre-colonial administration refers to the system of government that existed in Nigeria ______.",
+    options: [
+      "after independence",
+      "before British colonial rule",
+      "during military rule",
+      "after the civil war",
     ],
     answerIndex: 1,
   },
   {
-    prompt:
-      "In a system with separation of powers, which branch is responsible for interpreting laws?",
-    options: ["Executive", "Legislative", "Judicial", "Administrative"],
+    prompt: "The traditional political system of the Hausa-Fulani was mainly ______.",
+    options: ["democratic", "republican", "monarchical", "acephalous"],
     answerIndex: 2,
   },
   {
     prompt:
-      "What is a consequence of the rule of law being upheld in a society?",
-    options: [
-      "Increased corruption",
-      "Protection of individual rights",
-      "Reduced accountability",
-      "Arbitrary governance",
-    ],
+      "The traditional ruler in the Hausa-Fulani political system was known as the ______.",
+    options: ["Oba", "Emir", "Obi", "Attah"],
     answerIndex: 1,
   },
   {
-    prompt: "What is a characteristic of a military system of government?",
-    options: [
-      "Elected representatives",
-      "Rule by the armed forces",
-      "Separation of powers",
-      "Protection of individual rights",
-    ],
+    prompt: "The Sokoto Caliphate was established by ______.",
+    options: ["Obafemi Awolowo", "Usman dan Fodio", "Jaja of Opobo", "Nnamdi Azikiwe"],
     answerIndex: 1,
+  },
+  {
+    prompt: "The political system of the pre-colonial Yoruba was headed by the ______.",
+    options: ["Emir", "Oba", "Obi", "Warrant Chief"],
+    answerIndex: 1,
+  },
+  {
+    prompt: "The Oyo Empire was headed by the ______.",
+    options: ["Alaafin", "Sultan", "Eze", "Amanyanabo"],
+    answerIndex: 0,
   },
   {
     prompt:
-      "Which system of government is typically associated with democratic principles?",
-    options: ["Military", "Authoritarian", "Civilian", "Totalitarian"],
+      "The council that assisted the Alaafin in the administration of the Oyo Empire was called the ______.",
+    options: ["Oyo Mesi", "Ogboni", "Ekpe", "Ndi Ichie"],
+    answerIndex: 0,
+  },
+  {
+    prompt: "The pre-colonial Igbo political system was mainly ______.",
+    options: ["centralised", "monarchical", "decentralised", "military"],
     answerIndex: 2,
   },
   {
-    prompt: "In a civilian system of government, who typically holds power?",
-    options: [
-      "Military officers",
-      "Elected representatives",
-      "Traditional leaders",
-      "Religious leaders",
-    ],
+    prompt:
+      "In the traditional Igbo political system, the council of elders was known as ______.",
+    options: ["Oyo Mesi", "Ndi Ichie", "Emirate Council", "Ogboni"],
     answerIndex: 1,
   },
   {
-    prompt: "What is a potential advantage of a civilian system of government?",
+    prompt: "One major feature of the pre-colonial Igbo political system was ______.",
     options: [
-      "Increased stability through force",
-      "Protection of individual rights and freedoms",
-      "Rapid decision-making",
-      "Reduced accountability",
+      "absolute monarchy",
+      "collective decision-making",
+      "hereditary kingship in every community",
+      "military dictatorship",
     ],
     answerIndex: 1,
   },
 ];
 
-export const civicEducationQuestions: MCQ[] = [
-  {
-    prompt: "The head of the House of Representatives is _____.",
-    options: ["President", "Speaker", "Governor", "Councillor"],
-    answerIndex: 1,
-  },
-  {
-    prompt: "The nearest government to the grassroots is ___.",
-    options: [
-      "Federal Government",
-      "Local government",
-      "State government",
-      "Central government",
-    ],
-    answerIndex: 1,
-  },
-  {
-    prompt: "The head of the judiciary in Nigeria is known as ____. ",
-    options: ["Chief Justice", "Chief judge", "Magistrate", "Registrar"],
-    answerIndex: 0,
-  },
-  {
-    prompt:
-      "The head of the ministry in civil service at the state level is known as __.",
-    options: ["Minister", "Governor", "Judge", "Commissioner"],
-    answerIndex: 3,
-  },
-  {
-    prompt: "One of the following is not an attribute of courage.",
-    options: ["Boldness", "Bravery", "Determination", "Callous"],
-    answerIndex: 3,
-  },
-  {
-    prompt: "How many tiers of government are in Nigeria?",
-    options: ["2", "10", "36", "3"],
-    answerIndex: 3,
-  },
-  {
-    prompt: "The act of truancy among students is an act of _____.",
-    options: ["Homogeneity", "Heterogeneity", "Indiscipline", "Discipline"],
-    answerIndex: 2,
-  },
-  {
-    prompt:
-      "The quality of being satisfied and happy over personal achievement is called ___.",
-    options: ["Integrity", "Confederation", "Contentment", "Pride"],
-    answerIndex: 2,
-  },
-  {
-    prompt: "People of integrity promote all except one.",
-    options: [
-      "To promote good governance",
-      "To promote development",
-      "To promote disintegration",
-      "To promote success",
-    ],
-    answerIndex: 2,
-  },
-  {
-    prompt: "One of the following is not an attribute of integrity.",
-    options: ["Honesty", "Discipline", "Fair-play", "Lie"],
-    answerIndex: 3,
-  },
-  {
-    prompt:
-      "Conflict among people from the same ethnic group, town and state refers to ___.",
-    options: [
-      "Inter-ethnic conflict",
-      "Organized conflict",
-      "Perfect conflict",
-      "Intra-ethnic conflict",
-    ],
-    answerIndex: 3,
-  },
-  {
-    prompt:
-      "A neutral person who is used to settle disputes among people or groups is called ____. ",
-    options: ["Mediator", "Policeman", "Eze", "Lawyer"],
-    answerIndex: 0,
-  },
-  {
-    prompt:
-      "Unlawful behavior displayed by some people in the society is known as ___.",
-    options: ["Respect", "Abuse", "Common crime", "Pressure"],
-    answerIndex: 2,
-  },
-  {
-    prompt: "Causes of conflict involve the following except ____. ",
-    options: [
-      "Lack of information",
-      "Breach of agreement",
-      "Lack of human and material resources",
-      "Mutual understanding",
-    ],
-    answerIndex: 3,
-  },
-  {
-    prompt: "The worth, importance and usefulness of a thing refer to ____. ",
-    options: ["Generalization", "Attitude", "Value", "Skill"],
-    answerIndex: 2,
-  },
-  {
-    prompt: "Nigeria got her independence on ____. ",
-    options: [
-      "1st Oct, 1960",
-      "1st Oct, 1959",
-      "1st Oct, 1950",
-      "1st Oct, 1970",
-    ],
-    answerIndex: 0,
-  },
-  {
-    prompt:
-      "______ means showing more interest in the welfare of other people.",
-    options: [
-      "Dishonesty",
-      "Unfaithfulness",
-      "Selflessness",
-      "Untrustworthiness",
-    ],
-    answerIndex: 2,
-  },
-  {
-    prompt: "All are importance of honesty except _____.",
-    options: [
-      "Honesty makes a man honorable",
-      "Honesty brings favor",
-      "Honesty leads to reliability",
-      "It leads to selfishness",
-    ],
-    answerIndex: 3,
-  },
-  {
-    prompt: "Which of the following is a civic responsibility of a citizen?",
-    options: [
-      "Paying taxes",
-      "Disobeying laws",
-      "Causing conflict",
-      "Avoiding elections",
-    ],
-    answerIndex: 0,
-  },
-  {
-    prompt:
-      "Members of a society are expected to adhere to societal values for the ____. ",
-    options: [
-      "Enhancement of development",
-      "Empowerment of self dignity",
-      "Reduction of social vices",
-      "Relegation of morality",
-    ],
-    answerIndex: 0,
-  },
-  {
-    prompt: "An attribute of honesty is all except ____. ",
-    options: ["Tolerance", "Justice", "Compromise", "Liberty"],
-    answerIndex: 2,
-  },
-  {
-    prompt: "Discipline is described as the _____.",
-    options: [
-      "Ability to show hospitality",
-      "State or quality of being brave",
-      "Tendency to fight",
-      "Ability to behave in a controlled manner",
-    ],
-    answerIndex: 3,
-  },
-  {
-    prompt:
-      "The saying “ask for what you can do for your country and not what your country can do for you” denotes that ____. ",
-    options: [
-      "The country owes you no obligation",
-      "The country has both rights and obligations",
-      "Fundamental rights are to be safeguarded",
-      "Service and reward do not go together",
-    ],
-    answerIndex: 1,
-  },
-  {
-    prompt:
-      "In the contemporary society, youths can display nationalistic roles by showing the following attitudes except ____. ",
-    options: [
-      "Discouraging corrupt practices",
-      "Exploiting the environment",
-      "Contributing to development",
-      "Showing indifference to national issues",
-    ],
-    answerIndex: 3,
-  },
-  {
-    prompt:
-      "The quality of a person who is more concerned about the needs, joy and happiness of others than his own is called ____. ",
-    options: ["Honesty", "Obedience", "Selflessness", "Punctuality"],
-    answerIndex: 2,
-  },
-  {
-    prompt: "Which of the following is not a right?",
-    options: ["Punctuality", "Discipline", "Honesty", "Disrespect"],
-    answerIndex: 3,
-  },
-  {
-    prompt: "Citizenship can be attained in the following ways except ____. ",
-    options: ["Naturalization", "By birth", "By registration", "By conversion"],
-    answerIndex: 3,
-  },
-  {
-    prompt:
-      "Every citizen has the following duties and obligations except ____. ",
-    options: [
-      "Voting",
-      "Payment of taxes",
-      "Obedience to laws",
-      "Violation of others’ rights",
-    ],
-    answerIndex: 3,
-  },
-  {
-    prompt:
-      "When a person is upright in performing his duties, we say he is ____. ",
-    options: ["Honest", "Selfless", "Punctual", "Committed"],
-    answerIndex: 3,
-  },
-  {
-    prompt:
-      "The act of not hiding what one is doing from others is known as ____. ",
-    options: ["Discipline", "Honesty", "Punctuality", "Transparency"],
-    answerIndex: 3,
-  },
-  {
-    prompt: "In democracy, ultimate power belongs to the ____. ",
-    options: ["Leader", "Representative", "Lawyer", "People"],
-    answerIndex: 3,
-  },
-  {
-    prompt: "All these are qualification for voting in Nigeria except ___.",
-    options: ["Citizenship", "Age", "Residence", "Sex"],
-    answerIndex: 3,
-  },
-  {
-    prompt: "The best thing to do when your right is violated is to ___.",
-    options: ["Go to media", "Feel bad", "Form electorate", "Go to court"],
-    answerIndex: 3,
-  },
-  {
-    prompt:
-      "In Nigeria, for a single term, the president is constitutionally required to spend ___.",
-    options: ["6 years", "5 years", "3 years", "4 years"],
-    answerIndex: 3,
-  },
-  {
-    prompt: "The national anthem has ____ stanzas.",
-    options: ["3", "4", "5", "2"],
-    answerIndex: 3,
-  },
-  {
-    prompt: "The minimum voting age in Nigeria is ____. ",
-    options: ["18 years", "15 years", "30 years", "23 years"],
-    answerIndex: 0,
-  },
-  {
-    prompt: "Which of these is not an arm of government?",
-    options: ["Legislature", "Judiciary", "Executive", "Trade Union"],
-    answerIndex: 3,
-  },
-  {
-    prompt: "Which is a quality of a good leader?",
-    options: ["Disciplined", "Dishonest", "Arrogant", "Selfish"],
-    answerIndex: 0,
-  },
-  {
-    prompt: "Nigeria is practicing _____ party system.",
-    options: ["Multi", "One", "Two", "Ten"],
-    answerIndex: 0,
-  },
-  {
-    prompt: "Which is not a quality of a good leader?",
-    options: [
-      "Obey rules and regulations",
-      "Humility",
-      "Violent in nature",
-      "Kindhearted",
-    ],
-    answerIndex: 2,
-  },
-];
+export const civicEducationQuestions: MCQ[] = [];
 
-export const physicsQuestions = [
+// Answers come from the key in the source file (explanations were dropped).
+export const physicsQuestions: MCQ[] = [
   {
-    prompt: "The rate of change of displacement is:",
-    options: ["Speed", "Velocity", "Acceleration", "Momentum"],
-    answerIndex: 1,
-  },
-  {
-    prompt: "The S.I. unit of acceleration is:",
-    options: ["m/s", "m/s²", "N", "J"],
-    answerIndex: 1,
-  },
-  {
-    prompt: "An object's inertia is fundamentally measured by its:",
-    options: ["Velocity", "Mass", "Density", "Volume"],
-    answerIndex: 1,
-  },
-  {
-    prompt: "Newton's first law of motion is also known as the law of:",
+    prompt: "The primary goal of physics as an empirical science is to:",
     options: [
-      "Action and Reaction",
-      "Inertia",
-      "Momentum",
-      "Universal Gravitation",
-    ],
-    answerIndex: 1,
-  },
-  {
-    prompt: "The force that opposes motion between two surfaces in contact is:",
-    options: ["Tension", "Normal Force", "Gravity", "Friction"],
-    answerIndex: 3,
-  },
-  {
-    prompt: "In uniform circular motion, which quantity remains constant?",
-    options: ["Velocity", "Displacement", "Speed", "Acceleration"],
-    answerIndex: 2,
-  },
-  {
-    prompt: "The force pairs in Newton's Third Law act on:",
-    options: [
-      "The same body",
-      "Different bodies",
-      "The same point",
-      "Only solid bodies",
+      "invent electronic gadgets for industrial production",
+      "understand the fundamental laws that govern the universe and the relationship between matter and energy",
+      "classify living organisms based on physiological behavior",
+      "synthesize organic molecules from elemental substances",
     ],
     answerIndex: 1,
   },
   {
     prompt:
-      "The mathematical expression F = ma represents which of Newton's laws?",
-    options: ["First Law", "Second Law", "Third Law", "Law of Gravitation"],
-    answerIndex: 1,
-  },
-  {
-    prompt: "Which of these is a vector quantity?",
-    options: ["Speed", "Distance", "Displacement", "Time"],
-    answerIndex: 2,
-  },
-  {
-    prompt:
-      "The point through which the entire weight of an object appears to act is called the:",
-    options: ["Centre of Mass", "Centre of Gravity", "Pivot", "Fulcrum"],
+      "Which branch of physics is primarily concerned with the study of heat, work, temperature, and statistical mechanical systems?",
+    options: ["Geophysics", "Thermodynamics", "Optics", "Acoustics"],
     answerIndex: 1,
   },
   {
     prompt:
-      "For a body to be in equilibrium, the vector sum of all external forces acting on it must be:",
-    options: ["1", "-1", "0", "Constant"],
+      "The study of the propagation, behavior, and properties of light and electromagnetic radiation is classified under:",
+    options: ["Mechanics", "Electromagnetism", "Optics", "Nuclear Physics"],
     answerIndex: 2,
   },
   {
-    prompt: "A body is in dynamic equilibrium when it is:",
-    options: [
-      "At rest",
-      "Rotating",
-      "Accelerating",
-      "Moving with constant velocity",
-    ],
-    answerIndex: 3,
+    prompt:
+      "A researcher analyzing the physical structure, seismic waves, and magnetic field of the Earth is working in the field of:",
+    options: ["Astrophysics", "Biophysics", "Geophysics", "Quantum Mechanics"],
+    answerIndex: 2,
   },
   {
-    prompt: "The turning effect of a force about a pivot is called:",
-    options: ["Impulse", "Pressure", "Work", "Moment"],
-    answerIndex: 3,
-  },
-  {
-    prompt: "A ball resting at the bottom of a hemisphere is an example of:",
+    prompt:
+      "Which of the following subfields of physics led directly to the development of semiconductor electronics and modern microprocessors?",
     options: [
-      "Unstable equilibrium",
-      "Stable equilibrium",
-      "Neutral equilibrium",
-      "Dynamic equilibrium",
+      "Classical Mechanics",
+      "Solid-State (Condensed Matter) Physics",
+      "Hydrodynamics",
+      "Wave Optics",
     ],
     answerIndex: 1,
   },
   {
     prompt:
-      "To increase the stability of an object, you should aim for a low centre of gravity and a:",
-    options: [
-      "Small base area",
-      "Zero base area",
-      "Large base area",
-      "High centre of mass",
-    ],
-    answerIndex: 2,
-  },
-  {
-    prompt:
-      "In the Principle of Moments, the sum of clockwise moments equals the sum of:",
-    options: [
-      "Total force",
-      "Net force",
-      "Anti-clockwise moments",
-      "Total weight",
-    ],
-    answerIndex: 2,
-  },
-  {
-    prompt:
-      "Which principle states that energy can be neither created nor destroyed, only transformed?",
-    options: [
-      "Law of Gravity",
-      "Newton's Second Law",
-      "Law of Conservation of Energy",
-      "Law of Conservation of Mass",
-    ],
-    answerIndex: 2,
-  },
-  {
-    prompt: "The ability to do work is defined as:",
-    options: ["Power", "Force", "Momentum", "Energy"],
-    answerIndex: 3,
-  },
-  {
-    prompt:
-      "The total linear momentum of an isolated system remains constant. This is the Law of Conservation of:",
-    options: ["Energy", "Mass", "Linear Momentum", "Angular Momentum"],
-    answerIndex: 2,
-  },
-  {
-    prompt:
-      "When a pendulum is at the peak of its swing, its kinetic energy is:",
-    options: ["Maximum", "Zero", "Half of its potential energy", "Constant"],
+      "The branch of physics that investigates the structure, properties, and interactions of atomic nuclei is called:",
+    options: ["Atomic Physics", "Nuclear Physics", "Plasma Physics", "Particle Kinematics"],
     answerIndex: 1,
   },
   {
-    prompt: "In an elastic collision, which form of energy is conserved?",
+    prompt:
+      "Which branch of physics bridges the gap between biological systems and physical principles (e.g., nerve impulse conduction, mechanics of joints)?",
+    options: ["Medical Electronics", "Biophysics", "Biochemistry", "Kinematics"],
+    answerIndex: 1,
+  },
+  {
+    prompt:
+      "In the scientific method, a tentative explanation formulated to account for observed phenomena before rigorous experimental testing is termed a:",
+    options: ["Scientific Law", "Hypothesis", "Theory", "Paradigm"],
+    answerIndex: 1,
+  },
+  {
+    prompt: "Which sequence represents the correct order of the scientific method in physics?",
     options: [
-      "Chemical Energy",
-      "Thermal Energy",
-      "Kinetic Energy",
-      "Potential Energy",
+      "Observation → Hypothesis → Experimentation → Analysis / Theory formulation",
+      "Experimentation → Law → Observation → Hypothesis",
+      "Theory formulation → Observation → Conclusion → Hypothesis",
+      "Hypothesis → Law → Theory → Observation",
+    ],
+    answerIndex: 0,
+  },
+  {
+    prompt:
+      "Which of the following errors is caused by observing an instrument scale from an oblique angle rather than perpendicular to the line of sight?",
+    options: [
+      "Systematic zero error",
+      "Environmental temperature error",
+      "Parallax error",
+      "Calibration error",
     ],
     answerIndex: 2,
   },
   {
-    prompt: "The formula E = mc² relates:",
+    prompt: "The precision of a measuring instrument is determined by its:",
     options: [
-      "Force and acceleration",
-      "Work and distance",
-      "Power and time",
-      "Mass and energy",
+      "overall length and weight",
+      "least count (smallest reliable division)",
+      "brand and manufacturer",
+      "sensitivity to ambient humidity",
+    ],
+    answerIndex: 1,
+  },
+  {
+    prompt:
+      "Which of the following instruments provides the greatest precision when measuring the diameter of a thin copper wire of diameter approximately 0.45 mm?",
+    options: [
+      "A 30 cm plastic ruler",
+      "A standard pair of dividers",
+      "Vernier calipers",
+      "Micrometer screw gauge",
     ],
     answerIndex: 3,
   },
   {
     prompt:
-      "When a book falls from a shelf, its potential energy is converted into:",
+      "What is the zero error of a micrometer screw gauge if, when closed tightly without any object, the zero mark on the thimble lies 3 divisions below the datum line?",
     options: [
-      "Thermal energy",
-      "Sound energy",
+      "Positive zero error (+0.03 mm)",
+      "Negative zero error (-0.03 mm)",
+      "Random observational error",
+      "No zero error",
+    ],
+    answerIndex: 0,
+  },
+  {
+    prompt:
+      "Which of the following precautions minimizes random errors in physics laboratory experiments?",
+    options: [
+      "Ignoring instrument zero errors",
+      "Taking repeated readings and calculating the mean value",
+      "Using only worn instruments",
+      "Rounding off figures before intermediate calculations",
+    ],
+    answerIndex: 1,
+  },
+  {
+    prompt: "Which of the following lists contains ONLY fundamental SI physical quantities?",
+    options: [
+      "Mass, length, velocity, time",
+      "Length, mass, electric current, temperature",
+      "Force, electric current, volume, time",
+      "Weight, length, luminous intensity, pressure",
+    ],
+    answerIndex: 1,
+  },
+  {
+    prompt: "Which of the following units is an SI fundamental (base) unit?",
+    options: ["Newton (N)", "Coulomb (C)", "Kelvin (K)", "Joule (J)"],
+    answerIndex: 2,
+  },
+  {
+    prompt: "The SI unit of electric charge (Coulomb) expressed in fundamental base units is:",
+    options: ["A·s", "A·s⁻¹", "kg·m·s⁻²", "V·s"],
+    answerIndex: 0,
+  },
+  {
+    prompt: "Which of the following quantities is a dimensionless physical quantity?",
+    options: [
+      "Specific heat capacity",
+      "Relative density",
+      "Acceleration due to gravity",
+      "Electric field intensity",
+    ],
+    answerIndex: 1,
+  },
+  {
+    prompt: "Which of the following is NOT an SI base quantity?",
+    options: [
+      "Luminous intensity",
+      "Amount of substance",
+      "Electromotive force",
+      "Electric current",
+    ],
+    answerIndex: 2,
+  },
+  {
+    prompt:
+      "The supplementary SI unit used for measuring solid angles in three-dimensional space is the:",
+    options: ["Radian", "Steradian", "Degree", "Candela"],
+    answerIndex: 1,
+  },
+  {
+    prompt: "The dimension of Momentum is identical to the dimension of which physical quantity?",
+    options: ["Work", "Impulse", "Power", "Acceleration"],
+    answerIndex: 1,
+  },
+  {
+    prompt: "What is the dimensional formula for Power?",
+    options: ["[M L² T⁻²]", "[M L² T⁻³]", "[M L T⁻³]", "[M L⁻¹ T⁻²]"],
+    answerIndex: 1,
+  },
+  {
+    prompt:
+      "The dimensional formula of dynamic viscosity (η) derived from Poiseuille's formula or Stokes' law (F = 6πηrv) is:",
+    options: ["[M L⁻¹ T⁻¹]", "[M L T⁻¹]", "[M L² T⁻¹]", "[M L⁻² T⁻²]"],
+    answerIndex: 0,
+  },
+  {
+    prompt: "The dimensional representation of Planck's constant (h) is:",
+    options: ["[M L² T⁻¹]", "[M L² T⁻²]", "[M L T⁻¹]", "[M L³ T⁻²]"],
+    answerIndex: 0,
+  },
+  {
+    prompt: "Which of the following physical quantities has the dimensional formula [M L⁻¹ T⁻²]?",
+    options: [
+      "Surface tension",
+      "Modulus of elasticity (Stress)",
+      "Moment of a force",
+      "Gravitational potential",
+    ],
+    answerIndex: 1,
+  },
+  {
+    prompt:
+      "The period T of a simple pendulum is believed to depend on the pendulum length l and acceleration due to gravity g as T = k·l^x · g^y. What are the values of x and y?",
+    options: ["x = 1, y = 1", "x = 1/2, y = -1/2", "x = -1/2, y = 1/2", "x = 2, y = -2"],
+    answerIndex: 1,
+  },
+  {
+    prompt: "Which physical quantity has the same unit as Energy per unit volume?",
+    options: ["Momentum", "Pressure", "Power", "Angular acceleration"],
+    answerIndex: 1,
+  },
+  {
+    prompt: "Which of the following sets contains ONLY scalar quantities?",
+    options: [
+      "Displacement, acceleration, velocity",
+      "Temperature, mass, electrical resistance",
+      "Force, impulse, torque",
+      "Weight, momentum, magnetic flux",
+    ],
+    answerIndex: 1,
+  },
+  {
+    prompt: "Which of the following physical quantities is a vector?",
+    options: [
+      "Magnetic field intensity",
+      "Electric potential",
       "Kinetic energy",
-      "Chemical energy",
+      "Specific latent heat",
     ],
-    answerIndex: 2,
-  },
-  {
-    prompt: "The S.I. unit of work and energy is the:",
-    options: ["Watt", "Newton", "Volt", "Joule"],
-    answerIndex: 3,
-  },
-  {
-    prompt: "Power is defined as the rate of doing:",
-    options: ["Force", "Energy", "Work", "Velocity"],
-    answerIndex: 2,
+    answerIndex: 0,
   },
   {
     prompt:
-      "A rocket's motion (propulsion) is an application of the principle of conservation of:",
-    options: ["Energy", "Angular Momentum", "Linear Momentum", "Mass"],
+      "Two vectors of magnitudes 6 N and 8 N act at a right angle (90°) to each other. What is the magnitude of their resultant force?",
+    options: ["2 N", "14 N", "10 N", "48 N"],
     answerIndex: 2,
   },
   {
-    prompt: "The mechanical energy of a system is the sum of its:",
+    prompt: "Which of the following is a fundamental quantity?",
+    options: ["Velocity", "Electric current", "Force", "Pressure"],
+    answerIndex: 1,
+  },
+  {
+    prompt:
+      "Which of the following pairs contains one vector quantity and one scalar quantity?",
     options: [
-      "Heat and Work",
-      "Mass and Velocity",
-      "Kinetic and Potential energy",
+      "Displacement and Velocity",
+      "Work and Energy",
+      "Momentum and Speed",
       "Force and Acceleration",
     ],
     answerIndex: 2,
   },
   {
-    prompt: "The first equation of motion gives the relation between:",
-    options: [
-      "Position and time",
-      "Position and velocity",
-      "Velocity and time",
-      "Velocity and acceleration",
-    ],
+    prompt: "The dimension [ML²T⁻²] represents which of the following physical quantities?",
+    options: ["Power", "Momentum", "Work", "Surface tension"],
     answerIndex: 2,
   },
   {
-    prompt: "What is the formula for calculating momentum (p)?",
-    options: ["p = F × t", "p = F/a", "p = m × v", "p = 1/2 mv²"],
-    answerIndex: 2,
-  },
-  {
-    prompt:
-      "The force of attraction between any two objects in the universe is described by the Law of:",
-    options: [
-      "Electromagnetism",
-      "Conservation of Energy",
-      "Universal Gravitation",
-      "Relativity",
-    ],
-    answerIndex: 2,
-  },
-  {
-    prompt: "Which of the following is a vector quantity?",
-    options: ["Speed", "Distance", "Displacement", "Time"],
-    answerIndex: 2,
-  },
-  {
-    prompt: "The rate of change of momentum is equal to the applied:",
-    options: ["Work", "Energy", "Power", "Force"],
-    answerIndex: 3,
-  },
-  {
-    prompt: "In uniformly accelerated motion, the acceleration is:",
-    options: ["Zero", "Increasing", "Decreasing", "Constant"],
-    answerIndex: 3,
-  },
-  {
-    prompt: "A projectile follows a path that is:",
-    options: ["Straight line", "Elliptical", "Circular", "Parabolic"],
-    answerIndex: 3,
-  },
-  {
-    prompt: "The force that causes an object to move in a circle is called:",
-    options: [
-      "Centrifugal force",
-      "Centripetal force",
-      "Frictional force",
-      "Gravitational force",
-    ],
+    prompt: "Which of the following units is equivalent to the Joule (J)?",
+    options: ["kg·m·s⁻¹", "kg·m²·s⁻²", "kg·m⁻¹·s⁻²", "kg·m²·s⁻³"],
     answerIndex: 1,
   },
   {
+    prompt: "Which instrument is most suitable for measuring the internal diameter of a test tube?",
+    options: ["Micrometer screw gauge", "Metre rule", "Vernier calipers", "Pair of dividers"],
+    answerIndex: 2,
+  },
+  {
     prompt:
-      "The property of a body to resist a change in its state of motion or rest is called:",
-    options: ["Momentum", "Inertia", "Force", "Acceleration"],
+      "A vernier caliper has a main scale reading of 3.5 cm and the 4th vernier division coincides with a main scale mark. If the vernier scale has 10 divisions per 0.9 cm, what is the final reading?",
+    options: ["3.504 cm", "3.54 cm", "3.90 cm", "3.50 cm"],
     answerIndex: 1,
   },
   {
-    prompt: "What is the S.I. unit for angular velocity?",
-    options: ["m/s", "N·m", "rad/s", "Hz"],
+    prompt: "Which of the following groups consists ONLY of derived units?",
+    options: [
+      "Newton, Kelvin, Candela",
+      "Ampere, Second, Metre",
+      "Watt, Pascal, Joule",
+      "Kilogram, Hertz, Mole",
+    ],
     answerIndex: 2,
   },
   {
     prompt:
-      "Which concept states that an object immersed in a fluid experiences an upward buoyant force equal to the weight of the fluid displaced?",
-    options: [
-      "Newton's Law of Motion",
-      "Law of Gravitation",
-      "Bernoulli's Principle",
-      "Principle of Archimedes",
-    ],
-    answerIndex: 3,
+      "What is the reading of a micrometer screw gauge if the sleeve reads 4.5 mm and the 28th division on the thimble coincides with the datum line (pitch 0.5 mm, 50 divisions on thimble)?",
+    options: ["4.78 mm", "4.528 mm", "5.28 mm", "4.28 mm"],
+    answerIndex: 0,
   },
   {
-    prompt: "Resonance occurs when the driving frequency matches the system's:",
-    options: [
-      "Damping coefficient",
-      "Applied force",
-      "Natural frequency",
-      "Amplitude",
-    ],
-    answerIndex: 2,
+    prompt:
+      "The scientific guess made before an experiment is carried out is best described as:",
+    options: ["Hypothesis", "Observation", "Ohm's law", "Theory"],
+    answerIndex: 0,
   },
   {
-    prompt: "The S.I. unit of power is the:",
-    options: ["Ampere", "Joule", "Watt", "Kilogram"],
-    answerIndex: 2,
+    prompt: "Who deduced the gravitational law?",
+    options: ["Michael Faraday", "Isaac Newton", "Einstein", "Dalton Charles"],
+    answerIndex: 1,
   },
 ];
 
-export const mathQuestions: MCQ[] = [
-  {
-    prompt: "Find x if logx 8 = 3.",
-    options: ["2", "4", "3", "1"],
-    answerIndex: 0,
-  },
-  {
-    prompt: "_____ is an angle between 0° and 90°.",
-    options: ["right angle", "acute angle", "straight angle", "reflex angle"],
-    answerIndex: 1,
-  },
-  {
-    prompt: "The sum of angles at a point is",
-    options: ["90°", "60°", "360°", "180°"],
-    answerIndex: 2,
-  },
-  {
-    prompt: "Solve the equation (x − 4)(x + 9) = 0.",
-    options: ["4, -9", "4, 9", "-4, -9", "-4, 9"],
-    answerIndex: 0,
-  },
-  {
-    prompt: "Write the number in standard form: 5000.",
-    options: ["5×10³", "5.0×10⁴", "5.0×10²", "5×10²"],
-    answerIndex: 0,
-  },
-  {
-    prompt: "Calculate √(0.36)² + (0.54)² to 2 s.f.",
-    options: ["0.65", "6.80", "7.0", "−6.80"],
-    answerIndex: 0,
-  },
-  {
-    prompt:
-      "The antilog of {-2}.3869 is? (Note that the characteristic is negative and the mantissa is positive)",
-    options: ["0.002437", "0.02437", "0.2437", "2.437"],
-    answerIndex: 1,
-  },
-  {
-    prompt: "Express 0.0078 in standard form.",
-    options: ["7.8×10⁻³", "7.8×10⁻²", "7.8×10⁰", "7.8×10²"],
-    answerIndex: 0,
-  },
-  {
-    prompt: "Express 4081.0392 to 2 significant figures.",
-    options: ["4100", "4081.04", "4081.02", "4080"],
-    answerIndex: 0,
-  },
-  {
-    prompt:
-      "The length of a wall is 20 m to 1 s.f. Calculate possible percentage error in this measurement.",
-    options: ["±0.25", "±25", "25", "5"],
-    answerIndex: 1,
-  },
-  {
-    prompt: "Estimate which has least value:",
-    options: ["0.256/48", "2.56/0.48", "2.56/4.8", "49"],
-    answerIndex: 0,
-  },
-  {
-    prompt: "Express 36.8761 correct to 2 d.p.",
-    options: ["36.88", "36.87", "36.90", "36.876"],
-    answerIndex: 0,
-  },
-  {
-    prompt: "Express 36.8761 correct to 2 s.f.",
-    options: ["37", "36.9", "36", "30"],
-    answerIndex: 0,
-  },
-  {
-    prompt:
-      "If πr² = 27π, calculate r to a suitable degree of accuracy. Take π = 3.1.",
-    options: ["3.1", "9.3", "9.4", "9.1"],
-    answerIndex: 0,
-  },
-  {
-    prompt: "The logarithm of 1000 base 10 is",
-    options: ["3", "5", "6", "9"],
-    answerIndex: 0,
-  },
-  {
-    prompt: "Given log₁₀2 = 0.3010, find log₁₀8.",
-    options: ["0.9030", "0.9130", "0.9140", "0.8103"],
-    answerIndex: 0,
-  },
-  {
-    prompt: "Simplify 10² × 10³.",
-    options: ["10⁵", "10⁶", "10⁷", "10⁸"],
-    answerIndex: 0,
-  },
-  {
-    prompt: "If log x = 2, what is x?",
-    options: ["100", "10", "0", "501"],
-    answerIndex: 0,
-  },
-  {
-    prompt: "Find the characteristic of log₁₀0.045.",
-    options: ["−2", "2", "7", "−5"],
-    answerIndex: 0,
-  },
-  {
-    prompt: "A line segment in a circle is a",
-    options: ["chord", "diameter", "arc", "none"],
-    answerIndex: 0,
-  },
-  {
-    prompt: "What is the sum of opposite angles in a cyclic quadrilateral?",
-    options: ["90°", "180°", "60°", "360°"],
-    answerIndex: 1,
-  },
-  {
-    prompt: "A quadrilateral inscribed in a circle is called",
-    options: ["cyclic", "cyclic quadrilateral", "chord", "none"],
-    answerIndex: 1,
-  },
-  {
-    prompt: "A chord through center is called",
-    options: ["chord", "diameter", "arc", "none"],
-    answerIndex: 1,
-  },
-  {
-    prompt: "An angle in a semicircle is always",
-    options: ["60°", "right angle", "straight line", "180°"],
-    answerIndex: 1,
-  },
-  {
-    prompt: "General form of quadratic equation is",
-    options: ["ax + b = 0", "ax² + bx + c = 0", "ax² − c = 0", "none"],
-    answerIndex: 1,
-  },
-  {
-    prompt: "Solve x² = 9.",
-    options: ["x = ±5", "x = ±3", "x = ±7", "x = ±9"],
-    answerIndex: 1,
-  },
-  {
-    prompt: "What must be added to x² + 6x to complete the square?",
-    options: ["6", "9", "10", "4"],
-    answerIndex: 1,
-  },
-  {
-    prompt: "Simplify √50.",
-    options: ["10", "5√2", "10√2", "3√2"],
-    answerIndex: 1,
-  },
-  {
-    prompt: "Rationalize the denominator of 1/√3.",
-    options: ["5/2", "√3/3", "√3/2", "2/√3"],
-    answerIndex: 1,
-  },
-  {
-    prompt: "Evaluate √8 + √18.",
-    options: ["3", "5√2", "2", "1"],
-    answerIndex: 1,
-  },
-  {
-    prompt: "Multiply (√5 + 2)(√5 − 2).",
-    options: ["2", "3", "1", "0"],
-    answerIndex: 2,
-  },
-  {
-    prompt: "If log₂x = 5 find x.",
-    options: ["2", "5", "32", "30"],
-    answerIndex: 2,
-  },
-  {
-    prompt: "Simplify (x²)³.",
-    options: ["4", "8", "x⁶", "x⁵"],
-    answerIndex: 2,
-  },
-  {
-    prompt: "Evaluate 16½.",
-    options: ["1", "2", "4", "3"],
-    answerIndex: 2,
-  },
-  {
-    prompt: "Evaluate 5⁰.",
-    options: ["2", "3", "1", "4"],
-    answerIndex: 2,
-  },
-  {
-    prompt: "Solve 3x − 5 = 10.",
-    options: ["x = 2", "x = 3", "x = 5", "x = 6"],
-    answerIndex: 2,
-  },
-  {
-    prompt: "Find roots of x² − 4 = 0.",
-    options: ["x = ±1", "x = ±3", "x = ±2", "x = ±4"],
-    answerIndex: 2,
-  },
-  {
-    prompt:
-      "If a number is doubled and 3 is added, the result is 15, what is the number?",
-    options: ["4", "7", "6", "5"],
-    answerIndex: 2,
-  },
-  {
-    prompt: "Convert XCIV to a standard number.",
-    options: ["104", "114", "94", "100"],
-    answerIndex: 2,
-  },
-  {
-    prompt: "How many decimal places are in 0.0075?",
-    options: ["2", "3", "4", "5"],
-    answerIndex: 2,
-  },
-];
+export const mathQuestions: MCQ[] = [];
 
+// NOTE: the source file had no answer key. All answers were worked out by hand; please verify.
 export const englishQuestions: MCQ[] = [
-  // 3
   {
-    prompt:
-      "Due to poor visibility, all aircrafts were grounded at the Kano airport for two days. This means that:",
+    prompt: "Which of the following is a noun?",
+    options: ["Beautiful", "Quickly", "Teacher", "Run"],
+    answerIndex: 2,
+  },
+  {
+    prompt: "Identify the adjective in this sentence: The beautiful girl is singing.",
+    options: ["The", "Beautiful", "Girl", "Singing"],
+    answerIndex: 1,
+  },
+  {
+    prompt: "Which of the following is a pronoun?",
+    options: ["Table", "They", "Beautiful", "Jump"],
+    answerIndex: 1,
+  },
+  {
+    prompt: "An adverb is a word that modifies ______.",
     options: [
-      "All aircrafts had mechanical problems",
-      "The runway of Kano airport was damaged",
-      "No aircraft could take off",
-      "There was a visible disturbance at Kano airport",
+      "Only nouns",
+      "Only pronouns",
+      "Verbs, adjectives and other adverbs",
+      "Only conjunctions",
     ],
     answerIndex: 2,
   },
-  // 4
   {
-    prompt:
-      "Getting six distinctions in your mock examination is praiseworthy, but do not allow it to get into your head. This means that the good result:",
-    options: [
-      "Has made you mad",
-      "Has not bothered you",
-      "Could be better",
-      "Should not make you conceited",
-    ],
-    answerIndex: 3,
+    prompt: "Identify the verb in this sentence: The children are playing football.",
+    options: ["Children", "Football", "Playing", "The"],
+    answerIndex: 2,
   },
-  // 5
   {
-    prompt:
-      "Segun held the audience spell bound with his performance. This means that:",
-    options: [
-      "The play was a good one",
-      "All the actors put up a good performance",
-      "All the actors except Segun performed very well",
-      "Members of the audience were captivated by Segun’s performance",
-    ],
-    answerIndex: 3,
-  },
-  // 6
-  {
-    prompt:
-      "Matters came to a head when the man accused his wife of infidelity. This means that the:",
-    options: [
-      "Accusation worsened the relationship between the couple",
-      "Couple were living peacefully before the accusation",
-      "Husband hit the wife on the head because of her misbehaviour",
-      "Wife had been proved to be unfaithful by the husband",
-    ],
+    prompt: "Which of these is a preposition?",
+    options: ["Under", "Beautiful", "Slowly", "Sing"],
     answerIndex: 0,
   },
-  // 7
   {
-    prompt:
-      "The way the young pupils were chasing the poor mad woman made my blood boil. This means that:",
+    prompt: "Which of the following is a conjunction?",
+    options: ["Because", "House", "Quickly", "Happy"],
+    answerIndex: 0,
+  },
+  {
+    prompt: "Identify the interjection in this sentence: Wow! That is a beautiful dress.",
+    options: ["That", "Beautiful", "Wow!", "Dress"],
+    answerIndex: 2,
+  },
+  {
+    prompt: 'In the sentence "She bought a new bag", the word "new" is a/an ______.',
+    options: ["Noun", "Verb", "Adjective", "Adverb"],
+    answerIndex: 2,
+  },
+  {
+    prompt: "Which of the following is a proper noun?",
+    options: ["City", "School", "Nigeria", "Country"],
+    answerIndex: 2,
+  },
+  {
+    prompt: "A sentence is a group of words that expresses ______.",
+    options: ["A sound", "A complete thought", "A question only", "A command only"],
+    answerIndex: 1,
+  },
+  {
+    prompt: "Which of the following is a simple sentence?",
     options: [
-      "The pupils were made to chase the poor woman",
-      "I was agitated about the actions of the pupils",
-      "The mad woman was angry with the pupils",
-      "My boil was actually boiling because the pupils maltreated the mad woman",
+      "I came, and he left.",
+      "Although she was tired, she continued working.",
+      "The boy is reading.",
+      "I know that she is coming.",
+    ],
+    answerIndex: 2,
+  },
+  {
+    prompt: "A compound sentence consists of ______.",
+    options: [
+      "One independent clause",
+      "Two or more independent clauses",
+      "One dependent clause only",
+      "A phrase and a word",
     ],
     answerIndex: 1,
   },
-  // 8
   {
-    prompt:
-      "The former chairman has no moral right to criticize the present chairman because he also has a skeleton in his cupboard. This means that:",
+    prompt: "Which of these is a complex sentence?",
     options: [
-      "The former chairman has an unpleasant secret that is hidden",
-      "The present chairman has not done anything wrong so far",
-      "The former chairman maintained a moral standard during his last tenure",
-      "The former chairman left a very terrifying skeleton in a large wardrobe",
-    ],
-    answerIndex: 0,
-  },
-  // 9
-  {
-    prompt: "The Supreme Court __overturned__ the ruling of the high court.",
-    options: ["Upheld", "Nullified", "Agreed", "Justified"],
-    answerIndex: 1,
-  },
-  // 10 (5 options → keep A,B,C,E)
-  {
-    prompt: "The ornament should be handled with care because it is __fragile__.",
-    options: ["Expensive", "Uncommon", "Golden", "Delicate"],
-    answerIndex: 3,
-  },
-  // 11 (5 options → keep A–D, correct is C)
-  {
-    prompt:
-      "The minister announced that the government would soon make a law to prohibit the showing of __obscene__ films.",
-    options: ["Violent", "Dangerous", "Immoral", "Frightful"],
-    answerIndex: 2,
-  },
-  // 12 (5 options → keep A–D)
-  {
-    prompt: "Her eloping with a man is a __stigma__ to the family.",
-    options: ["Disgrace", "Pride", "Calamity", "Disappointment"],
-    answerIndex: 0,
-  },
-  // 13 (5 options → keep A–D, correct C)
-  {
-    prompt: "His approach to work is rather __perfunctory__.",
-    options: ["Careful", "Serious", "Careless", "Encouraging"],
-    answerIndex: 2,
-  },
-  // 14 (5 options → keep A–D)
-  {
-    prompt:
-      "The retiring officer’s contribution towards the growth of the company was __invaluable__.",
-    options: ["Inestimable", "Unnoticeable", "Negligible", "Inconsequential"],
-    answerIndex: 0,
-  },
-  // 15 (5 options → keep A,B,C,E)
-  {
-    prompt:
-      "The general’s response to the question on whether he would retire from the army was __evasive__.",
-    options: ["Clear", "Undecided", "Definite", "Elusive"],
-    answerIndex: 3,
-  },
-  // 16 (5 options → keep A–D)
-  {
-    prompt:
-      "He poured a lot of __invectives__ in a speech that was supposed to be a vote of thanks.",
-    options: ["Praises", "Requests", "Denials", "Curses"],
-    answerIndex: 3,
-  },
-  // 17 (5 options → keep A–D)
-  {
-    prompt:
-      "The politician was given a __tumultuous__ welcome when he came to address the rally.",
-    options: ["Pleasant", "Noisy", "Discouraging", "Well organized"],
-    answerIndex: 1,
-  },
-  // 18
-  {
-    prompt: "Everyone must be ____ bed by 9 pm.",
-    options: ["On", "Over", "Inside", "In"],
-    answerIndex: 3,
-  },
-  // 19
-  {
-    prompt: "Tekena was told not to allow pleasure to interfere ____ his duty.",
-    options: ["On", "Over", "With", "Beside"],
-    answerIndex: 2,
-  },
-  // 20
-  {
-    prompt: "The pupils were advised not to laugh ____ mad people.",
-    options: ["At", "On", "Over", "In"],
-    answerIndex: 0,
-  },
-  // 21
-  {
-    prompt:
-      "If you want to succeed in life, you will have to shake ______ your lazy habits.",
-    options: ["Against", "If", "Over", "Off"],
-    answerIndex: 3,
-  },
-  // 22
-  {
-    prompt: "It is high time you ________ smoking.",
-    options: ["Stopped", "Should stop", "Must stop", "Stop"],
-    answerIndex: 0,
-  },
-  // 23
-  {
-    prompt: "The office ______ he works is fully air-conditioned.",
-    options: ["To which", "By which", "Where", "That"],
-    answerIndex: 2,
-  },
-  // 24
-  {
-    prompt:
-      "I do not like to flatter people, but I must say that Boma is _______ beautiful girl in the school.",
-    options: ["A", "A more", "Very", "The most"],
-    answerIndex: 3,
-  },
-  // 25
-  {
-    prompt: "He has stopped drinking, _______?",
-    options: ["Does he?", "Hasn’t he?", "Doesn’t he?", "Did he?"],
-    answerIndex: 1,
-  },
-  // 26
-  {
-    prompt: "_________ in his right senses will give shelter to a known thief.",
-    options: ["Somebody", "Everybody", "Nobody", "Someone"],
-    answerIndex: 2,
-  },
-  // 27
-  {
-    prompt: "The dress he wore was ____ praise.",
-    options: ["Quite", "-", "Much", "More"],
-    answerIndex: 0,
-  },
-  // 28
-  {
-    prompt: "cantEEn",
-    options: ["Seen", "Ebb", "Leaf", "Receive"],
-    answerIndex: 3,
-  },
-  // 29
-  {
-    prompt: "sAW",
-    options: ["Sow", "Low", "Woo", "Hawk"],
-    answerIndex: 3,
-  },
-  // 30 (D is blank in doc → pad with “-”)
-  {
-    prompt: "bOIl",
-    options: ["Cow", "Coy", "Buoyancy", "-"],
-    answerIndex: 1,
-  },
-  // 31
-  {
-    prompt: "hOUse",
-    options: ["Cow", "Hour", "Tower", "Sour"],
-    answerIndex: 0,
-  },
-  // 32
-  {
-    prompt: "CHagrin",
-    options: ["Challenge", "Chemistry", "Shelf", "Catch"],
-    answerIndex: 2,
-  },
-  // 33
-  {
-    prompt: "PLait",
-    options: ["Lump", "Apply", "Police", "Prank"],
-    answerIndex: 3,
-  },
-  // 34
-  {
-    prompt: "sheLF",
-    options: ["Halves", "Cough", "Shell", "Shears"],
-    answerIndex: 3,
-  },
-  // 35 (only 3 options → pad with “-”)
-  {
-    prompt: "It's high time you ______ seeing her.",
-    options: ["Stop", "Will stop", "Stopping", "-"],
-    answerIndex: 0,
-  },
-  // 36
-  {
-    prompt: "Idawari enjoys _____ soccer.",
-    options: ["To play", "Play", "Playing", "To be playing"],
-    answerIndex: 2,
-  },
-  // 37
-  {
-    prompt:
-      "The teacher warned the students not to take her kindness for granted. This means that:",
-    options: [
-      "She is very strict",
-      "They should not abuse her kindness",
-      "She dislikes all the students",
-      "They should help her more",
-    ],
-    answerIndex: 1,
-  },
-  // 38
-  {
-    prompt:
-      "The workers decided to down tools because of poor wages. This means that they:",
-    options: [
-      "Collected new tools",
-      "Refused to work",
-      "Broke the tools",
-      "Changed their work place",
-    ],
-    answerIndex: 1,
-  },
-  // 39
-  {
-    prompt:
-      "A good citizen must obey the laws of the country. This means that a good citizen should:",
-    options: [
-      "Refuse to pay taxes",
-      "Disobey authorities",
-      "Respect the rules of the nation",
-      "Travel out of the country",
+      "John and Peter are friends.",
+      "She came, but I left.",
+      "I stayed at home because it was raining.",
+      "The baby is sleeping.",
     ],
     answerIndex: 2,
   },
-  // 40
   {
-    prompt:
-      "The pupils applauded the principal for his __magnanimity__. The underlined word means:",
-    options: ["Wickedness", "Generosity", "Laziness", "Pride"],
+    prompt: "Which of the following is an interrogative sentence?",
+    options: [
+      "Close the door.",
+      "What is your name?",
+      "She is my sister.",
+      "What a beautiful day!",
+    ],
     answerIndex: 1,
+  },
+  {
+    prompt: "Identify the sentence with a compound structure.",
+    options: [
+      "She sings beautifully.",
+      "I wanted to go, but it was raining.",
+      "Because he was sick, he stayed home.",
+      "The little boy is crying.",
+    ],
+    answerIndex: 1,
+  },
+  {
+    prompt: "A clause that cannot stand alone as a complete sentence is called a ______.",
+    options: [
+      "Main clause",
+      "Independent clause",
+      "Dependent clause",
+      "Simple sentence",
+    ],
+    answerIndex: 2,
+  },
+  {
+    prompt: "Concord refers to the agreement between ______.",
+    options: [
+      "Nouns and adjectives",
+      "Subjects and verbs",
+      "Pronouns and prepositions",
+      "Adverbs and conjunctions",
+    ],
+    answerIndex: 1,
+  },
+  {
+    prompt: "The boy ______ to school every day.",
+    options: ["Go", "Goes", "Going", "Gone"],
+    answerIndex: 1,
+  },
+  {
+    prompt: "The girls ______ dancing in the hall.",
+    options: ["Is", "Was", "Are", "Has"],
+    answerIndex: 2,
+  },
+  {
+    prompt: "Neither John nor Peter ______ present yesterday.",
+    options: ["Were", "Are", "Was", "Have"],
+    answerIndex: 2,
+  },
+  {
+    prompt: "Everybody ______ to be successful.",
+    options: ["Want", "Wants", "Wanting", "Have wanted"],
+    answerIndex: 1,
+  },
+  {
+    prompt: "The teacher, together with the students, ______ in the classroom.",
+    options: ["Are", "Were", "Is", "Have"],
+    answerIndex: 2,
+  },
+  {
+    prompt: "Mathematics ______ my favourite subject.",
+    options: ["Are", "Were", "Is", "Have"],
+    answerIndex: 2,
+  },
+  {
+    prompt: "The news ______ very interesting.",
+    options: ["Are", "Is", "Were", "Have"],
+    answerIndex: 1,
+  },
+  {
+    prompt: "Either the students or the teacher ______ responsible for the mistake.",
+    options: ["Are", "Were", "Is", "Have"],
+    answerIndex: 2,
+  },
+  {
+    prompt: "A number of students ______ absent today.",
+    options: ["Is", "Was", "Are", "Has"],
+    answerIndex: 2,
+  },
+  {
+    prompt: "Tense refers to the time at which an action ______.",
+    options: ["Is performed", "Is described", "Is named", "Is questioned"],
+    answerIndex: 0,
+  },
+  {
+    prompt: "Which of the following is in the simple present tense?",
+    options: [
+      "She is cooking.",
+      "She cooked.",
+      "She cooks every day.",
+      "She has cooked.",
+    ],
+    answerIndex: 2,
+  },
+  {
+    prompt: "I ______ to the market yesterday.",
+    options: ["Go", "Goes", "Went", "Going"],
+    answerIndex: 2,
+  },
+  {
+    prompt: "They ______ football now.",
+    options: ["Play", "Played", "Are playing", "Have played"],
+    answerIndex: 2,
+  },
+  {
+    prompt: "She ______ her homework before her mother arrived.",
+    options: ["Has finished", "Had finished", "Finishes", "Is finishing"],
+    answerIndex: 1,
+  },
+  {
+    prompt: "We ______ in Lagos since 2020.",
+    options: ["Live", "Lived", "Have lived", "Are living"],
+    answerIndex: 2,
+  },
+  {
+    prompt: "By this time tomorrow, I ______ my examination.",
+    options: ["Write", "Wrote", "Will have written", "Am writing"],
+    answerIndex: 2,
+  },
+  {
+    prompt: "The sun ______ in the east.",
+    options: ["Rise", "Rises", "Rising", "Rose"],
+    answerIndex: 1,
+  },
+  {
+    prompt: "I ______ my friend next week.",
+    options: ["Visited", "Visit", "Will visit", "Have visited"],
+    answerIndex: 2,
+  },
+  {
+    prompt: "When we arrived, the meeting ______.",
+    options: [
+      "Already starts",
+      "Has already started",
+      "Had already started",
+      "Will already start",
+    ],
+    answerIndex: 2,
+  },
+  {
+    prompt: "Sequence of tenses refers to the correct use of tenses in ______.",
+    options: [
+      "A single word",
+      "Related clauses in a sentence",
+      "Only questions",
+      "Only commands",
+    ],
+    answerIndex: 1,
+  },
+  {
+    prompt: "She said that she ______ tired.",
+    options: ["Is", "Was", "Are", "Be"],
+    answerIndex: 1,
+  },
+  {
+    prompt: "He told me that he ______ the work the previous day.",
+    options: ["Completes", "Has completed", "Had completed", "Will complete"],
+    answerIndex: 2,
+  },
+  {
+    prompt: "Mary said that she ______ coming the following day.",
+    options: ["Is", "Was", "Will", "Has"],
+    answerIndex: 1,
+  },
+  {
+    prompt: "If I had known, I ______ helped you.",
+    options: ["Will have", "Would have", "Shall", "Can"],
+    answerIndex: 1,
+  },
+  {
+    prompt: "John said that he ______ to school every day.",
+    options: ["Goes", "Went", "Going", "Go"],
+    answerIndex: 1,
+  },
+  {
+    prompt: "The principal announced that the examination ______ the following Monday.",
+    options: ["Will begin", "Would begin", "Begins yesterday", "Has begun"],
+    answerIndex: 1,
+  },
+  {
+    prompt: "If he studies hard, he ______ the examination.",
+    options: ["Passed", "Would pass", "Will pass", "Had passed"],
+    answerIndex: 2,
   },
 ];
 
