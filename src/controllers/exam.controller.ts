@@ -4,13 +4,16 @@ import { prisma } from "../db.js";
 import { shuffle } from "../utils/shuffle.js";
 import { computeScore } from "../utils/score.js";
 import { Category } from "@prisma/client";
+import { getSandboxMode } from "../utils/settings.js";
 
 const SCIENCE_SUBJECT_CODES = ["ENG", "MTH", "CHE", "BIO", "PHY"];
 const ARTS_SUBJECT_CODES = ["ENG", "MTH", "CIV", "ECO", "GOV"];
 
+// Sessions are scoped to the current platform mode so toggling sandbox never resumes the other mode's session.
 async function getActiveSession(studentId: string) {
+  const isSandbox = await getSandboxMode();
   return prisma.examSession.findFirst({
-    where: { studentId },
+    where: { studentId, isSandbox },
     orderBy: { createdAt: "desc" },
     include: { subjectAttempts: true }
   });
@@ -24,9 +27,13 @@ export async function startSession(req: Request, res: Response) {
     return res.json(existing);
   }
   const session = await prisma.examSession.create({
-    data: { studentId }
+    data: { studentId, isSandbox: await getSandboxMode() }
   });
   res.status(201).json(session);
+}
+
+export async function getMode(_req: Request, res: Response) {
+  res.json({ sandboxMode: await getSandboxMode() });
 }
 
 export async function getAssignedSubjects(req: Request, res: Response) {
@@ -40,13 +47,13 @@ export async function getAssignedSubjects(req: Request, res: Response) {
 export async function startSubject(req: Request, res: Response) {
   const studentId = req.user!.sub;
   const { subjectId } = req.params;
-  const session = await getActiveSession(studentId) ?? await prisma.examSession.create({ data: { studentId } });
+  const session = await getActiveSession(studentId) ?? await prisma.examSession.create({ data: { studentId, isSandbox: await getSandboxMode() } });
   // idempotent: if attempt exists return it
   let attempt = await prisma.subjectAttempt.findUnique({ where: { sessionId_subjectId: { sessionId: session.id, subjectId } }, include: { answers: true } });
   if (attempt?.startedAt) return res.json(attempt);
   const subject = await prisma.subject.findUnique({ where: { id: subjectId } });
   if (!subject) return res.status(404).json({ error: "Subject not found" });
-  const questions = await prisma.question.findMany({ where: { subjectId, isSandbox: false }, orderBy: { createdAt: "asc" } });
+  const questions = await prisma.question.findMany({ where: { subjectId, isSandbox: session.isSandbox }, orderBy: { createdAt: "asc" } });
   if (questions.length === 0) return res.status(400).json({ error: "No questions for this subject" });
   const randomized = shuffle(questions.map(q => q.id));
   attempt = await prisma.subjectAttempt.upsert({

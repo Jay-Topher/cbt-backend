@@ -4,7 +4,7 @@ import { requireAuth } from "../middleware/auth.js";
 import {
   createStudent, listStudents, upsertSubject, addQuestion, setSubjectDuration,
   leaderboard, createAdmin, deleteStudent, resetSession,
-  listQuestions
+  listQuestions, getSandboxModeSetting, updateSandboxMode
 } from "../controllers/admin.controller.js";
 
 const r = Router();
@@ -19,4 +19,6 @@ r.patch("/subjects/:subjectId/duration", setSubjectDuration);
 r.get("/leaderboard", leaderboard);
 r.post("/admins", createAdmin);
 r.post("/sessions/:studentId/reset", resetSession);
+r.get("/sandbox-mode", getSandboxModeSetting);
+r.put("/sandbox-mode", updateSandboxMode);
 export default r;
