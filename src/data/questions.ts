@@ -1127,7 +1127,222 @@ export const physicsQuestions: MCQ[] = [
   },
 ];
 
-export const mathQuestions: MCQ[] = [];
+// Answers come from the key in the source file, except Q40 (see below).
+// The source gave only three options (A-C) for most questions, so a fourth option,
+// "None of the above" (NONE), was added to those to satisfy the MCQ type.
+// CHECK items: Q12 and Q19 have keyed answers that are mathematically wrong,
+// and Q33 repeats Q10.
+const NONE = "None of the above";
+
+export const mathQuestions: MCQ[] = [
+  {
+    prompt: "Simplify: √12 + √3",
+    options: ["3√3", "4√3", "4√2", NONE],
+    answerIndex: 0,
+  },
+  {
+    prompt: "There are ____ methods used to solve a number-based system.",
+    options: ["2", "3", "4", NONE],
+    answerIndex: 1,
+  },
+  {
+    prompt: "Another name for decimal is ____.",
+    options: ["Binary", "Denary", "Octal", NONE],
+    answerIndex: 1,
+  },
+  {
+    prompt: "Convert 256₁₀ to base eight.",
+    options: ["400₈", "500₈", "336₈", NONE],
+    answerIndex: 0,
+  },
+  {
+    prompt: "Evaluate: log₁₀ 100",
+    options: ["2", "−2", "−1/2", NONE],
+    answerIndex: 0,
+  },
+  {
+    prompt: "There are ____ laws of logarithms.",
+    options: ["5", "6", "7", NONE],
+    answerIndex: 1,
+  },
+  {
+    prompt:
+      "A number which cannot be expressed as a product or ratio of two integers is known as ____.",
+    options: ["Rational number", "Irrational number", "Natural number", "None of the above"],
+    answerIndex: 1,
+  },
+  {
+    prompt: "Rationalize the denominator: 1/(2 + √3)",
+    options: ["2 − √3", "2 + √3", "2 + √2", NONE],
+    answerIndex: 0,
+  },
+  {
+    prompt: "Express 0.4375 (base 10) as a binary number.",
+    options: ["0.0111₂", "0.1011₂", "0.0011₂", NONE],
+    answerIndex: 0,
+  },
+  {
+    prompt: "Find x if logₓ 16 = 4.",
+    options: ["2", "4", "6", NONE],
+    answerIndex: 0,
+  },
+  {
+    prompt: "A number which can be expressed as a ratio of two integers is known as ____.",
+    options: ["Rational number", "Irrational number", "Prime number", "All of the above"],
+    answerIndex: 0,
+  },
+  {
+    // CHECK: log₁₀ 4 + log₁₀ 50 = log₁₀ 200 ≈ 2.301, so none of A-C is exact.
+    // The key says A (2); the question may have been meant as log₁₀ 2 + log₁₀ 50 or log₁₀ 4 + log₁₀ 25.
+    prompt: "Evaluate: log₁₀ 4 + log₁₀ 50.",
+    options: ["2", "3", "4", NONE],
+    answerIndex: 0,
+  },
+  {
+    prompt: "Simplify: √3/√5.",
+    options: ["√15/5", "2√15/5", "3√5/5", NONE],
+    answerIndex: 0,
+  },
+  {
+    prompt: "Evaluate: log 15 − log 5.",
+    options: ["log 5", "log 3", "log 3³", NONE],
+    answerIndex: 1,
+  },
+  {
+    prompt: "Evaluate: √2/(√3 − 1).",
+    options: ["(√6 − √2)/2", "(√2 − √6)/2", "2/(√6 − √2)", NONE],
+    answerIndex: 2,
+  },
+  {
+    prompt: "Which of these is not an example of a rational number?",
+    options: ["2/5", "√7", "21/12", NONE],
+    answerIndex: 1,
+  },
+  {
+    prompt:
+      "Before addition or subtraction operations can be applied in surds, the surds involved must be ____ to have the same base.",
+    options: ["Simplified", "Terminated", "Cleared", NONE],
+    answerIndex: 0,
+  },
+  {
+    prompt: "Expand: (a + 2)².",
+    options: ["a² + 4a + 4", "a² − 4a − 4", "a² − 4a + 4", NONE],
+    answerIndex: 0,
+  },
+  {
+    prompt: "What is the range of the following set of numbers: 5, 6, 7, 8, 12, 18?",
+    options: ["15", "13", "17", NONE],
+    answerIndex: 1,
+  },
+  {
+    prompt: "Find the mean of the following set of numbers: 3, 2, 0, 5, 7, 3, 11, 9.",
+    options: ["3", "2", "5", NONE],
+    answerIndex: 2,
+  },
+  {
+    prompt: "From the measures of central tendency, which of these is odd?",
+    options: ["Mean", "Mode", "Frequency", NONE],
+    answerIndex: 2,
+  },
+  {
+    prompt: "Simplify the equation: 3x + 2 = 8.",
+    options: ["2", "3", "4", NONE],
+    answerIndex: 0,
+  },
+  {
+    prompt: "Solve the equation: 13 + 4y = 6y + 8.",
+    options: ["−2½", "2½", "4½", NONE],
+    answerIndex: 1,
+  },
+  {
+    prompt: "Simplify √200.",
+    options: ["10√2", "5√5", "12√2", NONE],
+    answerIndex: 0,
+  },
+  {
+    prompt: "Evaluate: log₁₀₀ √10.",
+    options: ["1/5", "1/4", "log₁₀(1/100)", NONE],
+    answerIndex: 1,
+  },
+  {
+    prompt: "The occurrence of numbers in a group or set of numbers is known as ____.",
+    options: ["Mean", "Mode", "Median", NONE],
+    answerIndex: 1,
+  },
+  {
+    prompt: "What is the conjugate of the surd 3 + √3?",
+    options: ["3 − √3", "3 + √3", "√3 − 3", NONE],
+    answerIndex: 0,
+  },
+  {
+    prompt: "Evaluate: √5 × √20.",
+    options: ["10", "√100", "10√2", NONE],
+    answerIndex: 0,
+  },
+  {
+    prompt: "Simplify: log 45 − log 9.",
+    options: ["log 5", "3 log 5", "2 log₉ 5", NONE],
+    answerIndex: 0,
+  },
+  {
+    prompt: "Solve: 2ˣ = 32.",
+    options: ["5", "6", "7", NONE],
+    answerIndex: 0,
+  },
+  {
+    prompt: "Convert 01011₂ to base 10.",
+    options: ["11₁₀", "12₁₀", "14₁₀", NONE],
+    answerIndex: 0,
+  },
+  {
+    prompt: "Simplify: log₁₀ 8 / log₁₀ 4.",
+    options: ["3/2", "3/5", "2/3", NONE],
+    answerIndex: 0,
+  },
+  {
+    // CHECK: this repeats Q10.
+    prompt: "If logₓ 16 = 4, what is x?",
+    options: ["2", "4", "6", NONE],
+    answerIndex: 0,
+  },
+  {
+    prompt: "Simplify: √75.",
+    options: ["5√3", "3√5", "7√3", NONE],
+    answerIndex: 0,
+  },
+  {
+    prompt: "Evaluate: log₅ 125 + log₅ 25.",
+    options: ["log₅ 3125", "3 log₅ 3125", "5", NONE],
+    answerIndex: 2,
+  },
+  {
+    prompt: "Simplify: 5(2x − 1).",
+    options: ["−10x + 5", "−5 + 10x", "5(2x − 1)", NONE],
+    answerIndex: 1,
+  },
+  {
+    prompt: "Simplify: 5a − 2(3a + 3).",
+    options: ["5a − 6", "5a − 6a − 6", "5a + 6", NONE],
+    answerIndex: 1,
+  },
+  {
+    prompt: "Simplify: 3x + 2y − 5x + 4y.",
+    options: ["2x + 6y", "−2x + 6y", "−x + 6y", NONE],
+    answerIndex: 1,
+  },
+  {
+    prompt: "Factorize: x² + 5x + 6 = 0.",
+    options: ["x = −1 or x = −6", "x = −2 or x = −3", "x = 2 or x = 3", NONE],
+    answerIndex: 1,
+  },
+  {
+    // CHANGED: the key said "B. 1", but the value 1 is option A (B is 2).
+    // (√3 + √2)(√3 − √2) = 3 − 2 = 1, so the answer is A.
+    prompt: "Rationalize: (√3 + √2)(√3 − √2).",
+    options: ["1", "2", "3", NONE],
+    answerIndex: 0,
+  },
+];
 
 // NOTE: the source file had no answer key. All answers were worked out by hand; please verify.
 export const englishQuestions: MCQ[] = [
