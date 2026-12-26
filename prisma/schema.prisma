@@ -34,7 +34,8 @@ model Student {
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
 
-  sessions ExamSession[]
+  sessions     ExamSession[]
+  theoryScores TheoryScore[]
 }
 
 model Subject {
@@ -42,10 +43,12 @@ model Subject {
   name            String           @unique
   code            String           @unique
   defaultMinutes  Int              @default(25)
+  theoryMaxScore  Int? // null = theory scores cannot be recorded yet
   createdAt       DateTime         @default(now())
   updatedAt       DateTime         @updatedAt
   questions       Question[]
   subjectAttempts SubjectAttempt[]
+  theoryScores    TheoryScore[]
 }
 
 model Question {
@@ -111,6 +114,23 @@ model Answer {
 
   @@unique([attemptId, questionId])
   @@index([questionId])
+}
+
+// Paper-based theory scores, recorded by an admin. Independent of CBT sessions so resets don't wipe them.
+model TheoryScore {
+  id         String   @id @default(cuid())
+  studentId  String
+  subjectId  String
+  score      Float
+  recordedBy String? // AdminUser id that last recorded the score
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  student Student @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  subject Subject @relation(fields: [subjectId], references: [id], onDelete: Cascade)
+
+  @@unique([studentId, subjectId])
+  @@index([subjectId])
 }
 
 model AppSettings {

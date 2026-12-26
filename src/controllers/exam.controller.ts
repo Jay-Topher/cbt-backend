@@ -3,11 +3,9 @@ import type { Request, Response } from "express";
 import { prisma } from "../db.js";
 import { shuffle } from "../utils/shuffle.js";
 import { computeScore } from "../utils/score.js";
-import { Category } from "@prisma/client";
 import { getSandboxMode } from "../utils/settings.js";
-
-const SCIENCE_SUBJECT_CODES = ["ENG", "MTH", "CHE", "BIO", "PHY"];
-const ARTS_SUBJECT_CODES = ["ENG", "MTH", "CIV", "ECO", "GOV"];
+import { subjectCodesFor } from "../utils/subjects.js";
+import { roundScore, sumScores } from "../utils/theory.js";
 
 // Sessions are scoped to the current platform mode so toggling sandbox never resumes the other mode's session.
 async function getActiveSession(studentId: string) {
@@ -39,7 +37,7 @@ export async function getMode(_req: Request, res: Response) {
 export async function getAssignedSubjects(req: Request, res: Response) {
   const student = await prisma.student.findUnique({ where: { id: req.user!.sub } });
   if (!student) return res.status(404).json({ error: "Student not found" });
-  const codes = student.category === Category.SCIENCE ? SCIENCE_SUBJECT_CODES : ARTS_SUBJECT_CODES;
+  const codes = subjectCodesFor(student.category);
   const subjects = await prisma.subject.findMany({ where: { code: { in: codes } }, orderBy: { name: "asc" } });
   res.json(subjects);
 }
@@ -138,12 +136,19 @@ export async function finishSubject(req: Request, res: Response) {
 
 export async function getSessionSummary(req: Request, res: Response) {
   const studentId = req.user!.sub;
+  const isSandbox = await getSandboxMode();
   const session = await getActiveSession(studentId);
-  if (!session) return res.json({ attempts: [], total: 0 });
-  const attempts = await prisma.subjectAttempt.findMany({
-    where: { sessionId: session.id },
-    include: { subject: true }
-  });
-  const total = attempts.reduce((acc, a) => acc + (a.score || 0), 0);
-  res.json({ attempts, total });
+  const attempts = session
+    ? await prisma.subjectAttempt.findMany({
+        where: { sessionId: session.id },
+        include: { subject: true }
+      })
+    : [];
+  // Real paper results are hidden during sandbox practice runs.
+  const theoryScores = isSandbox
+    ? []
+    : await prisma.theoryScore.findMany({ where: { studentId }, include: { subject: true } });
+  const mcqTotal = sumScores(attempts);
+  const theoryTotal = sumScores(theoryScores);
+  res.json({ attempts, theoryScores, mcqTotal, theoryTotal, total: roundScore(mcqTotal + theoryTotal) });
 }
